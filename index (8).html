@@ -1,0 +1,3069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4e9ed" id="browserThemeColor">
+<meta name="description" content="F64 community giveaway: win a OnePlus Pad Go 2 tablet, FATMAN 2.0 books, Black Books or RBE SSC CGL Mains Test Series prizes.">
+<title>F64 Giveaway · OnePlus Pad Go 2 + FATMAN 2.0 + Black Book + RBE Mains</title>
+<style>
+:root {
+  --bg: #080914;
+  --card: #121629;
+  --card2: #191f36;
+  --line: #303956;
+  --gold: #ffc96b;
+  --pink: #ff4f9a;
+  --cyan: #69e3ed;
+  --txt: #f7f7fc;
+  --muted: #aab1c7;
+  --green: #54e2a0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--txt);
+  font: 15px/1.55 Inter,system-ui,Arial;
+  background: radial-gradient(ellipse at 15% 0%,#312047 0,transparent 38%),radial-gradient(ellipse at 100% 25%,#122f48 0,transparent 35%),var(--bg);
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: auto;
+  padding: 22px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 1000;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--pink);
+}
+
+.tag {
+  border: 1px solid #73503f;
+  color: var(--gold);
+  border-radius: 30px;
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(360px, .85fr);
+  gap: 18px;
+  align-items: stretch;
+  margin: 26px 0;
+}
+
+.intro, .prize, .panel {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: linear-gradient(145deg, #1b2038ed, #101424f5);
+  box-shadow: 0 18px 55px #0006;
+}
+
+.intro {
+  min-width: 0;
+  padding: clamp(22px, 4vw, 42px);
+  position: relative;
+  overflow: hidden;
+}
+
+.eyebrow {
+  color: var(--cyan);
+  font-weight: 900;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+}
+
+.intro h1 {
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: .98;
+  margin: 16px 0;
+}
+
+.intro h1 span {
+  background: linear-gradient(90deg, var(--gold), var(--pink));
+  color: transparent;
+  background-clip: text;
+}
+
+.intro p {
+  color: var(--muted);
+  max-width: 540px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0;
+}
+
+.chips b {
+  background: #ffffff0c;
+  border: 1px solid #ffffff18;
+  border-radius: 30px;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.prize {
+  min-width: 0;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  text-align: center;
+  background: linear-gradient(145deg, #351d42, #141a30);
+}
+
+.prize-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  align-items: stretch;
+  margin: 14px 0 10px;
+}
+
+.prize-item {
+  min-width: 0;
+  min-height: 218px;
+  padding: 12px 10px 11px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  border: 1px solid #ffffff16;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #ffffff09, #080b190d);
+}
+
+.prize-art {
+  width: 100%;
+  height: 154px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  isolation: isolate;
+}
+
+.prize-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform .25s ease, filter .25s ease;
+  filter: drop-shadow(0 9px 10px #0008);
+}
+
+.prize-item:hover .prize-art img {
+  transform: translateY(-4px) scale(1.025);
+}
+
+.prize-art .blackbook-cover {
+  mix-blend-mode: normal;
+}
+
+.prize-art .pinnacle-cover {
+  width: 112%;
+  height: 112%;
+  max-width: none;
+  object-fit: contain;
+  transform: scale(1.03);
+  -webkit-mask-image: radial-gradient(ellipse 62% 73% at 50% 50%, #000 70%, transparent 100%);
+  mask-image: radial-gradient(ellipse 62% 73% at 50% 50%, #000 70%, transparent 100%);
+  filter: contrast(1.08) saturate(1.12) drop-shadow(0 10px 9px #0009);
+}
+
+.prize-art .pinnacle-cover:hover {
+  transform: translateY(-4px) scale(1.06);
+}
+
+.prize-item strong {
+  display: block;
+  width: 100%;
+  font-size: 11px;
+  line-height: 1.3;
+  color: #fff;
+  text-align: center;
+}
+
+.rbe-series-art { width: 100%; height: 100%; overflow: visible; }
+.prize-item span {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.3;
+}
+
+.prize-summary {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px 15px;
+  border: 1px solid #ffffff18;
+  border-radius: 14px;
+  background: #080b1938;
+  text-align: left;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.prize-summary strong {
+  color: #fff;
+}
+
+.prize h2 {
+  margin: 8px 0 0;
+}
+
+.prize p {
+  margin: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/*Self-contained English Madhyam test-series artwork: no external image dependency.*/
+
+.english-series-art {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.english-series-art text {
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+.english-series-art .cover-shadow {
+  filter: drop-shadow(0 8px 8px #0007);
+}
+
+.english-series-art .cover-title {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: .5px;
+}
+
+.english-series-art .cover-small {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.english-series-art .cover-brand {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .8px;
+}
+
+.prize-summary .summary-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.prize-summary .summary-line + .summary-line {
+  margin-top: 3px;
+}
+
+.prize-summary .summary-count {
+  flex: 0 0 auto;
+  color: var(--gold);
+  font-weight: 900;
+}
+
+.channel-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  background: #168bd5;
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 900;
+  letter-spacing: .3px;
+  box-shadow: 0 5px 18px #168bd533;
+}
+
+.channel-cta:hover {
+  filter: brightness(1.08);
+}
+
+.countdown {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border: 1px solid #8d4b76;
+  border-radius: 16px;
+  background: linear-gradient(100deg,#30172f,#171a31);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.countdown strong {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.clock {
+  display: flex;
+  gap: 8px;
+}
+
+.timebox {
+  min-width: 58px;
+  text-align: center;
+  padding: 7px 9px;
+  border-radius: 10px;
+  background: #080b18;
+  border: 1px solid #ffffff1c;
+}
+
+.timebox b {
+  display: block;
+  font-size: 21px;
+  color: var(--cyan);
+  font-variant-numeric: tabular-nums;
+}
+
+.timebox small {
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+.closed {
+  display: none;
+  margin: 18px 0;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #ff4f9a;
+  border-radius: 18px;
+  background: linear-gradient(130deg,#35152b,#17182d);
+}
+
+.closed h2 {
+  font-size: clamp(28px,5vw,42px);
+  margin: 0;
+  color: #ff75ad;
+}
+
+.closed p {
+  color: #e2cbd8;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.stat {
+  padding: 12px;
+  text-align: center;
+  background: #090e1d;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+
+.stat strong {
+  display: block;
+  color: var(--gold);
+  font-size: 22px;
+}
+
+.stat small {
+  color: var(--muted);
+}
+
+.tabs {
+  display: flex;
+  gap: 9px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.tab,button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 17px;
+  font-weight: 850;
+  cursor: pointer;
+}
+
+.tab {
+  background: #1b2238;
+  color: #c7cce0;
+  border: 1px solid var(--line);
+}
+
+.tab.active,.primary {
+  background: linear-gradient(100deg,var(--gold),#ff9d65);
+  color: #24170c;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+.panel {
+  padding: clamp(18px,3vw,28px);
+  margin-bottom: 16px;
+}
+
+.panel h2 {
+  margin: 0;
+}
+
+.sub {
+  color: var(--muted);
+  margin: 5px 0 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.field {
+  margin: 10px 0;
+}
+
+.field label {
+  display: block;
+  font-weight: 750;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #d9dced;
+}
+
+input,select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  background: #090e1c;
+  border: 1px solid #39425f;
+  color: white;
+  font: inherit;
+  outline: none;
+}
+
+input:focus,select:focus {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px #69e3ed18;
+}
+
+.q {
+  padding: 17px;
+  margin: 14px 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(120deg,#0c1222,#14192b);
+}
+
+.qtop {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--cyan);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.q h3 {
+  font-size: 16px;
+  margin: 8px 0 12px;
+}
+
+.opt {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  margin: 7px 0;
+  border: 1px solid #303956;
+  border-radius: 11px;
+  color: #dfe4f2;
+  cursor: pointer;
+}
+
+.opt:has(input:checked) {
+  border-color: var(--pink);
+  background: #ff4f9a14;
+}
+
+.opt input {
+  width: auto;
+  accent-color: var(--pink);
+}
+
+.progress {
+  height: 7px;
+  background: #30364b;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.progress div {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg,var(--cyan),var(--pink));
+  transition: .25s;
+}
+
+.primary {
+  width: 100%;
+  font-size: 15px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+.primary:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
+.success,.error {
+  display: none;
+  padding: 17px;
+  border-radius: 14px;
+  margin-top: 14px;
+}
+
+.success {
+  background: #0d3027;
+  border: 1px solid #287b5b;
+  color: #c1ffe1;
+}
+
+.error {
+  background: #391b27;
+  border: 1px solid #8e3855;
+  color: #ffd2df;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.rules li {
+  margin: 9px 0;
+  color: #d6dbea;
+}
+
+.timerbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 14px 0;
+  padding: 12px 14px;
+  border: 1px solid #39425f;
+  border-radius: 13px;
+  background: #090e1c;
+}
+
+.timerbar strong {
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  font-size: 22px;
+}
+
+.timerbar.warning strong {
+  color: #ff759c;
+}
+
+.qmeta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .8px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #ffffff0d;
+  border: 1px solid #ffffff20;
+  color: var(--cyan);
+}
+
+.answerbox {
+  margin-top: 12px;
+}
+
+.answerbox input {
+  font-size: 16px;
+}
+
+.quiznav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.quiznav .primary {
+  margin-top: 0;
+}
+
+.qfeedback {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.lang-choice {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+  flex-wrap: wrap;
+}
+
+.lang-btn {
+  flex: 1;
+  min-width: 130px;
+  background: #090e1c;
+  color: #e9edfa;
+  border: 1px solid #39425f;
+  padding: 13px;
+  border-radius: 12px;
+}
+
+.lang-btn.active {
+  border-color: var(--gold);
+  background: linear-gradient(100deg,#ffc96b22,#ff4f9a18);
+  color: var(--gold);
+}
+
+.field select {
+  cursor: pointer;
+}
+
+.field select option {
+  background: #090e1c;
+  color: #f7f7fc;
+}
+
+.urgency-field {
+  display: none;
+  max-width: 340px;
+  margin: 6px 0 10px;
+  padding: 7px 10px;
+  border: 1px solid #303956;
+  border-radius: 11px;
+  background: #0c1222;
+}
+
+.urgency-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-bottom: 6px;
+}
+
+.urgency-head label {
+  font-size: 10px !important;
+  letter-spacing: .35px;
+  margin: 0 !important;
+}
+
+.urgency-head .note {
+  font-size: 10px;
+}
+
+.urgency-scale {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  max-width: 205px;
+  margin: 0 auto;
+}
+
+.urgency-scale label {
+  flex: 0 0 29px;
+  position: relative;
+  margin: 0 !important;
+}
+
+.urgency-scale input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.urgency-scale span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  border: 1px solid #39425f;
+  border-radius: 8px;
+  background: #090e1c;
+  font-weight: 850;
+  font-size: 12px;
+  color: #e9edfa;
+  cursor: pointer;
+}
+
+.urgency-scale input:checked+span {
+  border-color: var(--green);
+  background: #54e2a01c;
+  color: var(--green);
+  box-shadow: 0 0 0 1px #54e2a055;
+}
+
+.urgency-ends {
+  display: flex;
+  justify-content: space-between;
+  max-width: 205px;
+  margin: 4px auto 0;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .prize {
+    padding: 22px;
+  }
+  .prize-gallery {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 720px) {
+  .wrap {
+    padding: 14px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    margin: 18px 0;
+  }
+  .prize-gallery {
+    gap: 10px;
+  }
+  .prize-item {
+    min-height: 208px;
+    padding: 10px 8px;
+  }
+  .prize-art {
+    height: 145px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    padding: 24px;
+  }
+  .stats {
+    gap: 6px;
+  }
+  .stat {
+    padding: 9px 3px;
+  }
+  .stat strong {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 380px) {
+  .prize-gallery {
+    gap: 8px;
+  }
+  .prize-item {
+    min-height: 194px;
+    padding: 8px 6px;
+  }
+  .prize-art {
+    height: 132px;
+  }
+  .prize-item strong {
+    font-size: 10px;
+  }
+  .prize-item span {
+    font-size: 9px;
+  }
+}
+
+/*F64 quiz protection: discourages casual copying and makes shared captures identifiable.*/
+
+#quiz .q {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  position: relative;
+  overflow: hidden;
+}
+
+#quiz .q input,#quiz .q textarea {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+#quiz .q .quiz-watermark {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  opacity: .105;
+  color: #fff;
+  font-size: clamp(15px,3.2vw,27px);
+  font-weight: 1000;
+  letter-spacing: 2px;
+  transform: rotate(-23deg);
+  white-space: normal;
+  text-shadow: 0 1px 4px #000;
+}
+
+#quiz .q:after {
+  content: "F64 • OFFICIAL GIVEAWAY • ONE ATTEMPT";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+  text-align: center;
+  opacity: .12;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+@media print {
+  #quiz,.countdown,.tabs {
+    display: none !important;
+  }
+}
+
+/*Layout polish and consistent interactive states.*/
+
+button, input, select {
+  font: inherit;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.tabs {
+  align-items: center;
+}
+
+.tab {
+  transition: transform .18s ease, border-color .18s ease, background .18s ease;
+}
+
+.tab:hover {
+  transform: translateY(-1px);
+  border-color: #667394;
+}
+
+.panel h2 {
+  line-height: 1.25;
+}
+
+.field label {
+  letter-spacing: .25px;
+}
+
+.note {
+  line-height: 1.5;
+}
+
+.channel-cta {
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+
+
+/* ===== F64 polished light theme: clear contrast + focused timing accents ===== */
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --card2: #eef4f8;
+  --line: #d9e2ec;
+  --gold: #8a5700;
+  --pink: #ad456f;
+  --cyan: #176f7b;
+  --txt: #17243a;
+  --muted: #58677c;
+  --green: #20734f;
+}
+
+html { background: var(--bg); scroll-behavior: smooth; }
+body {
+  color: var(--txt);
+  background:
+    radial-gradient(ellipse at 8% 0%, #e9f2ff 0, transparent 36%),
+    radial-gradient(ellipse at 100% 14%, #e7f5f1 0, transparent 34%),
+    linear-gradient(180deg, #f8faff 0%, #f1f5f9 100%);
+}
+.wrap { color: var(--txt); }
+.top { color: #17243a; }
+.logo { color: #17243a; }
+.logo span { color: #b34f78; }
+.tag {
+  color: #8d3e63;
+  background: #fff1f6;
+  border: 1px solid #e9bfd0;
+}
+
+.intro, .prize, .panel {
+  color: #17243a;
+  border: 1px solid #d9e2ec;
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 12px 32px rgba(31, 50, 76, .075);
+}
+.intro {
+  background: linear-gradient(145deg, #ffffff 0%, #f7faff 100%);
+}
+.intro h1, .panel h2, .prize h2 { color: #17243a; }
+.intro h1 span {
+  background: linear-gradient(90deg, #99621b 0%, #b34f78 55%, #386e9c 100%);
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+.intro p, .sub, .note, .prize p, .prize-item span { color: #58677c; }
+.eyebrow { color: #176f7b; }
+.chips b {
+  color: #33465e;
+  background: #f1f6fb;
+  border: 1px solid #dce6ef;
+}
+
+.prize { background: linear-gradient(145deg, #ffffff 0%, #f5f9fc 100%); }
+.prize-item {
+  border: 1px solid #dbe4ed;
+  background: linear-gradient(145deg, #ffffff, #f7faff);
+  box-shadow: 0 5px 15px rgba(31,50,76,.055);
+}
+.prize-item strong { color: #26364d; }
+.prize-summary {
+  color: #4b5c71;
+  background: #f5f8fc;
+  border: 1px solid #dbe4ed;
+}
+.prize-summary strong { color: #26364d; }
+.prize-summary .summary-count { color: #875500; }
+
+.channel-cta {
+  color: #fff !important;
+  background: linear-gradient(100deg, #176f7b, #287f91);
+  box-shadow: 0 6px 17px rgba(23,111,123,.2);
+}
+.channel-cta:hover { filter: brightness(1.07); }
+
+/* Closing deadline: intentionally dark so the live clock stands out. */
+.countdown {
+  border: 1px solid #263f5d;
+  background: linear-gradient(110deg, #192b45 0%, #263e5d 100%);
+  box-shadow: 0 8px 20px rgba(23,39,62,.16);
+}
+.countdown strong { color: #ffffff; }
+.countdown > .note { color: #e1eaf5; font-weight: 750; }
+.clock { gap: 8px; }
+.timebox {
+  min-width: 58px;
+  background: #304968;
+  border: 1px solid #54708f;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+}
+.timebox b { color: #ffe08a; }
+.timebox small { color: #e2ebf5; font-weight: 800; }
+
+.closed {
+  border: 1px solid #e4b3c4;
+  background: linear-gradient(135deg, #fff2f6, #f4f4ff);
+}
+.closed h2 { color: #9f345d; }
+.closed p { color: #4e566a; }
+.stats { gap: 10px; }
+.stat {
+  color: #26364d;
+  background: linear-gradient(145deg, #f7faff, #eff6f7);
+  border: 1px solid #dbe5ed;
+}
+.stat strong { color: #176f7b; }
+.stat small { color: #58677c; font-weight: 650; }
+
+.tabs { gap: 9px; }
+.tab {
+  color: #3f5067;
+  background: #ffffff;
+  border: 1px solid #d5e0ea;
+  box-shadow: 0 3px 9px rgba(31,50,76,.045);
+}
+.tab.active {
+  color: #ffffff;
+  background: linear-gradient(100deg, #1c7180, #287f91);
+  border-color: #1c7180;
+}
+.tab:hover { border-color: #76a8b4; }
+.panel h2 { line-height: 1.25; }
+.sub { line-height: 1.55; }
+.field label {
+  color: #293a52;
+  font-weight: 800;
+}
+input, select {
+  color: #1c2b41;
+  background: #ffffff;
+  border: 1px solid #cbd8e4;
+}
+input::placeholder { color: #7b899b; opacity: 1; }
+input:focus, select:focus {
+  border-color: #287f91;
+  box-shadow: 0 0 0 3px rgba(40,127,145,.14);
+}
+select option { color: #1c2b41; background: #ffffff; }
+
+/* Quiz content: dark body text, calm surfaces, clearly legible choices. */
+.q {
+  color: #1c2b41;
+  border: 1px solid #d4e0eb;
+  background: linear-gradient(135deg, #ffffff 0%, #f4f8fc 100%);
+  box-shadow: 0 6px 17px rgba(31,50,76,.055);
+}
+.q h3 { color: #1a2a42; line-height: 1.45; }
+.q p { color: #53647a; }
+.qtop { color: #176f7b; }
+.qmeta .pill {
+  color: #31536b;
+  background: #eaf3f8;
+  border: 1px solid #cfdee9;
+}
+.qmeta .pill:last-child {
+  color: #7a4b00;
+  background: #fff4d9;
+  border-color: #efd18d;
+}
+.opt {
+  color: #2d3d53;
+  background: #ffffff;
+  border: 1px solid #d5e0ea;
+}
+.opt:hover { background: #f4f9fc; border-color: #9dbbc8; }
+.opt:has(input:checked) {
+  color: #71334f;
+  border-color: #c46b91;
+  background: #fff0f5;
+}
+.opt input { accent-color: #ad456f; }
+.progress { background: #e1e9f0; }
+.progress div { background: linear-gradient(90deg, #247e8c, #6e9eb2); }
+#progressText { color: #58677c; }
+
+/* Quiz timer: teal by default, high-contrast coral when time is nearly up. */
+.timerbar {
+  border: 1px solid #cbd9e5;
+  background: #edf4f8;
+}
+.timerbar .note { color: #344b63; font-weight: 800; }
+.timerbar strong {
+  padding: 5px 12px;
+  border-radius: 9px;
+  color: #ffffff;
+  background: #1d6877;
+  font-size: 22px;
+  letter-spacing: .3px;
+}
+.timerbar.warning {
+  border-color: #e2a2ad;
+  background: #fff0f1;
+}
+.timerbar.warning .note { color: #7b3444; }
+.timerbar.warning strong {
+  color: #ffffff;
+  background: #a9324d;
+  box-shadow: 0 3px 10px rgba(169,50,77,.18);
+}
+
+.primary {
+  color: #ffffff;
+  background: linear-gradient(100deg, #1c7180, #287f91);
+  box-shadow: 0 6px 15px rgba(28,113,128,.16);
+}
+.primary:hover:not(:disabled) { filter: brightness(1.07); }
+.primary:disabled { color: #f4f7fa; background: #91a3b3; opacity: .78; }
+.success {
+  color: #175b3e;
+  background: #e8f6ee;
+  border: 1px solid #a8d6bb;
+}
+.error {
+  color: #8d2d43;
+  background: #fff0f2;
+  border: 1px solid #e4aab6;
+}
+.rules li { color: #34445a; line-height: 1.6; }
+.pill {
+  color: #31536b;
+  background: #eaf3f8;
+  border: 1px solid #cfdee9;
+}
+.answerbox input { background: #fff; }
+.qfeedback { color: #58677c; }
+.lang-btn {
+  color: #34465e;
+  background: #ffffff;
+  border: 1px solid #cbd8e4;
+}
+.lang-btn.active {
+  color: #155f6c;
+  border-color: #6ca8b3;
+  background: #eaf5f7;
+  box-shadow: 0 0 0 2px rgba(40,127,145,.08);
+}
+.field select { cursor: pointer; }
+.urgency-field {
+  color: #34445a;
+  border: 1px solid #d5e0ea;
+  background: #f8fbfd;
+}
+.urgency-head label { color: #34445a; }
+.urgency-scale span {
+  color: #34465e;
+  background: #ffffff;
+  border: 1px solid #cbd8e4;
+}
+.urgency-scale input:checked + span {
+  color: #155c40;
+  background: #e8f6ee;
+  border-color: #78b997;
+  box-shadow: 0 0 0 1px rgba(32,115,79,.2);
+}
+.urgency-ends { color: #58677c; }
+
+/* The inline warning notice used to carry pale text from the dark theme. */
+.note[style*="ff7599"] {
+  color: #702d3e !important;
+  background: #fff0f2 !important;
+  border-color: #e2a5b2 !important;
+}
+.note[style*="var(--gold)"] { color: #805200 !important; }
+
+#quiz .q .quiz-watermark {
+  color: #71869a;
+  opacity: .055;
+  text-shadow: none;
+}
+#quiz .q:after {
+  color: #71869a;
+  opacity: .055;
+  text-shadow: none;
+}
+button, input, select { font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid #4b99a7;
+  outline-offset: 2px;
+}
+button { transition: transform .16s ease, filter .16s ease, box-shadow .16s ease; }
+button:not(:disabled):hover { filter: brightness(1.035); }
+button:not(:disabled):active { transform: translateY(1px); }
+::selection { color: #14263b; background: #cce8ed; }
+
+@media (max-width: 720px) {
+  .wrap { padding: 13px; }
+  .intro, .prize, .panel { border-radius: 19px; }
+  .countdown { gap: 10px; }
+  .timebox { min-width: 51px; padding: 7px 6px; }
+  .timebox b { font-size: 19px; }
+}
+
+
+
+
+/* ===== F64 visual refresh + three selectable palettes ===== */
+:root {
+  --page: #e8ecf8;
+  --glow-a: #d7def7;
+  --glow-b: #d7edee;
+  --surface: #f3f4fc;
+  --surface-soft: #e9ecfa;
+  --surface-deep: #dfe4f5;
+  --border-ui: #cbd2e9;
+  --ink: #202747;
+  --muted-ui: #616b89;
+  --accent-ui: #5a52b7;
+  --accent-2: #347f91;
+  --accent-3: #c15b87;
+  --accent-soft: #e5e3fa;
+  --accent-line: #b8b4e4;
+  --hero-a: #202c59;
+  --hero-b: #35467b;
+  --hero-c: #4d4a87;
+  --hero-ink: #ffffff;
+  --hero-muted: #dce4ff;
+  --hero-glow: #a7eee1;
+  --prize-a: #edeafb;
+  --prize-b: #dce8f8;
+  --success-bg: #e6f5ed;
+  --success-ink: #175b3e;
+  --error-bg: #fff0f2;
+  --error-ink: #8d2d43;
+  --gold: #e5b75c;
+  --pink: #c15b87;
+  --cyan: #347f91;
+  --green: #287b58;
+}
+body[data-theme="blossom"] {
+  --page: #f4e9ed;
+  --glow-a: #f3dce8;
+  --glow-b: #f4e5d6;
+  --surface: #fbf1f4;
+  --surface-soft: #f5e4eb;
+  --surface-deep: #ecd5e1;
+  --border-ui: #e5c4d2;
+  --ink: #43263b;
+  --muted-ui: #806579;
+  --accent-ui: #9a4778;
+  --accent-2: #b36b58;
+  --accent-3: #c05b82;
+  --accent-soft: #f6dfe9;
+  --accent-line: #dfadc3;
+  --hero-a: #47243f;
+  --hero-b: #743b65;
+  --hero-c: #94556d;
+  --hero-ink: #fffafd;
+  --hero-muted: #f8deea;
+  --hero-glow: #ffcfb3;
+  --prize-a: #f7e5ee;
+  --prize-b: #f5e8dc;
+  --success-bg: #e9f5ec;
+  --success-ink: #205c40;
+  --error-bg: #fff0f2;
+  --error-ink: #8d2d43;
+  --gold: #f0c47b;
+  --pink: #c05b82;
+  --cyan: #a85e85;
+  --green: #287b58;
+}
+body[data-theme="midnight"] {
+  color-scheme: dark;
+  --page: #101629;
+  --glow-a: #24244c;
+  --glow-b: #123a49;
+  --surface: #1c2540;
+  --surface-soft: #242f4d;
+  --surface-deep: #2d3a5a;
+  --border-ui: #3e4b6d;
+  --ink: #f1f3ff;
+  --muted-ui: #b7c1d8;
+  --accent-ui: #9b91ff;
+  --accent-2: #65c8d0;
+  --accent-3: #ff8db6;
+  --accent-soft: #343258;
+  --accent-line: #625d9a;
+  --hero-a: #171d3b;
+  --hero-b: #292d59;
+  --hero-c: #33466b;
+  --hero-ink: #ffffff;
+  --hero-muted: #d5def7;
+  --hero-glow: #8ee4dc;
+  --prize-a: #242645;
+  --prize-b: #1a3448;
+  --success-bg: #193b35;
+  --success-ink: #c6f7df;
+  --error-bg: #48283a;
+  --error-ink: #ffd6e1;
+  --gold: #f3ce75;
+  --pink: #ff8db6;
+  --cyan: #73d7df;
+  --green: #72d6a4;
+}
+html { background: var(--page); }
+body {
+  color: var(--ink) !important;
+  background:
+    radial-gradient(ellipse at 8% 0%, var(--glow-a) 0, transparent 39%),
+    radial-gradient(ellipse at 100% 15%, var(--glow-b) 0, transparent 35%),
+    linear-gradient(180deg, var(--page), var(--surface-soft)) !important;
+  transition: background .25s ease, color .25s ease;
+}
+.wrap { color: var(--ink); }
+.top { align-items: center; }
+.logo { color: var(--ink) !important; }
+.logo span { color: var(--accent-3) !important; }
+.top-right { display: flex; align-items: center; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+.tag {
+  color: var(--accent-ui) !important;
+  background: var(--accent-soft) !important;
+  border: 1px solid var(--accent-line) !important;
+  white-space: nowrap;
+}
+.theme-picker {
+  display: flex; align-items: center; gap: 7px;
+  padding: 5px 7px;
+  border-radius: 14px;
+  border: 1px solid var(--border-ui);
+  background: var(--surface);
+  box-shadow: 0 5px 14px rgba(30,38,75,.08);
+}
+.theme-label { color: var(--muted-ui); font-size: 9px; font-weight: 950; letter-spacing: 1.1px; padding: 0 3px; }
+.theme-options { display: flex; align-items: center; gap: 3px; }
+.theme-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-height: 28px; padding: 5px 8px; border-radius: 9px;
+  color: var(--muted-ui) !important; background: transparent !important;
+  border: 1px solid transparent !important; font: 850 9px/1 system-ui,Arial;
+  letter-spacing: .35px; cursor: pointer; box-shadow: none !important;
+}
+.theme-btn:hover { background: var(--surface-soft) !important; filter: none !important; }
+.theme-btn.active {
+  color: var(--accent-ui) !important; background: var(--accent-soft) !important;
+  border-color: var(--accent-line) !important;
+}
+.theme-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 2px rgba(120,120,150,.13); }
+.dot-aurora { background: linear-gradient(135deg,#5a52b7,#42a5a0); }
+.dot-blossom { background: linear-gradient(135deg,#b34e82,#e8a879); }
+.dot-midnight { background: linear-gradient(135deg,#222b55,#8c8bff); }
+.intro, .prize, .panel {
+  color: var(--ink) !important;
+  border: 1px solid var(--border-ui) !important;
+  box-shadow: 0 15px 38px rgba(35,42,83,.11), 0 2px 6px rgba(35,42,83,.045) !important;
+}
+.intro {
+  background: linear-gradient(132deg, var(--hero-a) 0%, var(--hero-b) 57%, var(--hero-c) 100%) !important;
+  border-color: color-mix(in srgb, var(--hero-b) 70%, white 30%) !important;
+  color: var(--hero-ink) !important;
+}
+.intro::after {
+  content: ""; position: absolute; width: 260px; height: 260px; right: -110px; top: -125px;
+  border-radius: 50%; border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 0 0 22px rgba(255,255,255,.035), 0 0 0 48px rgba(255,255,255,.025);
+  pointer-events: none;
+}
+.intro .eyebrow { color: var(--hero-glow) !important; }
+.intro h1 { color: var(--hero-ink) !important; text-shadow: 0 3px 18px rgba(0,0,0,.14); }
+.intro h1 span { background: linear-gradient(90deg,#ffe28c 0%,#ffb7d0 52%,#a9eee4 100%) !important; color: transparent !important; background-clip: text !important; -webkit-background-clip: text !important; }
+.intro p, .intro .note { color: var(--hero-muted) !important; }
+.intro .chips b {
+  color: #fff !important; background: rgba(255,255,255,.11) !important;
+  border: 1px solid rgba(255,255,255,.19) !important; backdrop-filter: blur(7px);
+}
+.intro .stat { background: rgba(9,15,43,.25) !important; border: 1px solid rgba(255,255,255,.18) !important; color: #fff !important; }
+.intro .stat strong { color: #ffe08a !important; }
+.intro .stat small { color: var(--hero-muted) !important; }
+.intro .channel-cta { background: linear-gradient(100deg,#f6c96d,#e997ae) !important; color: #2c2544 !important; box-shadow: 0 8px 20px rgba(0,0,0,.2) !important; }
+.prize {
+  background: linear-gradient(145deg, var(--prize-a), var(--prize-b)) !important;
+}
+.prize h2 { color: var(--ink) !important; }
+.prize-item {
+  color: var(--ink) !important; background: linear-gradient(145deg,var(--surface),var(--surface-soft)) !important;
+  border: 1px solid var(--border-ui) !important; box-shadow: 0 7px 17px rgba(35,42,83,.09) !important;
+}
+.prize-item strong { color: var(--ink) !important; }
+.prize-item span { color: var(--muted-ui) !important; }
+.prize-summary { color: var(--muted-ui) !important; background: var(--surface-soft) !important; border: 1px solid var(--border-ui) !important; }
+.prize-summary strong { color: var(--ink) !important; }
+.prize-summary .summary-count { color: var(--accent-ui) !important; }
+.panel { background: linear-gradient(145deg,var(--surface),var(--surface-soft)) !important; }
+.panel h2, .closed h2 { color: var(--ink) !important; }
+.sub, .note, .prize p, .qfeedback, .prize-item span { color: var(--muted-ui) !important; }
+.eyebrow { color: var(--accent-2) !important; }
+.chips b { color: var(--ink) !important; background: var(--surface-soft) !important; border-color: var(--border-ui) !important; }
+.channel-cta { background: linear-gradient(105deg,var(--accent-ui),var(--accent-2)) !important; color: #fff !important; box-shadow: 0 7px 17px rgba(45,65,125,.2) !important; }
+.countdown { border-color: #384b72 !important; background: linear-gradient(110deg,#192944,#2c4268) !important; }
+.countdown strong { color: #ffe08a !important; }
+.countdown > .note { color: #e5ecfa !important; }
+.timebox { background: #334c70 !important; border-color: #5d7394 !important; }
+.timebox b { color: #ffe08a !important; }
+.timebox small { color: #e6edf8 !important; }
+.closed { border: 1px solid var(--accent-line) !important; background: linear-gradient(135deg,var(--surface-soft),var(--accent-soft)) !important; }
+.closed p { color: var(--muted-ui) !important; }
+.stat { color: var(--ink) !important; background: var(--surface-soft) !important; border: 1px solid var(--border-ui) !important; }
+.stat strong { color: var(--accent-ui) !important; }
+.stat small { color: var(--muted-ui) !important; }
+.tab { color: var(--muted-ui) !important; background: var(--surface) !important; border: 1px solid var(--border-ui) !important; box-shadow: 0 4px 11px rgba(35,42,83,.07) !important; }
+.tab.active { color: #fff !important; background: linear-gradient(100deg,var(--accent-ui),var(--accent-2)) !important; border-color: transparent !important; }
+.field label, .urgency-head label { color: var(--ink) !important; }
+input, select, .answerbox input {
+  color: var(--ink) !important; background: var(--surface) !important; border: 1px solid var(--border-ui) !important;
+}
+input::placeholder { color: var(--muted-ui) !important; opacity: .78 !important; }
+input:focus, select:focus { border-color: var(--accent-2) !important; box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent-2) 18%,transparent) !important; }
+select option { color: var(--ink); background: var(--surface); }
+.q { color: var(--ink) !important; background: linear-gradient(135deg,var(--surface),var(--surface-soft)) !important; border: 1px solid var(--border-ui) !important; }
+.q h3 { color: var(--ink) !important; }
+.q p, .rules li { color: var(--muted-ui) !important; }
+.qtop { color: var(--accent-2) !important; }
+.qmeta .pill, .pill { color: var(--accent-ui) !important; background: var(--accent-soft) !important; border: 1px solid var(--accent-line) !important; }
+.qmeta .pill:last-child { color: #865716 !important; background: #fff0c9 !important; border-color: #e8cd8f !important; }
+.opt { color: var(--ink) !important; background: var(--surface) !important; border: 1px solid var(--border-ui) !important; }
+.opt:hover { background: var(--surface-soft) !important; border-color: var(--accent-2) !important; }
+.opt:has(input:checked) { color: var(--ink) !important; background: var(--accent-soft) !important; border-color: var(--accent-ui) !important; }
+.opt input { accent-color: var(--accent-ui) !important; }
+.progress { background: var(--surface-deep) !important; }
+.progress div { background: linear-gradient(90deg,var(--accent-ui),var(--accent-2),var(--accent-3)) !important; }
+#progressText { color: var(--muted-ui) !important; }
+.primary { color: #fff !important; background: linear-gradient(105deg,var(--accent-ui),var(--accent-2)) !important; box-shadow: 0 7px 17px rgba(45,65,125,.2) !important; }
+.primary:disabled { color: #e9edf5 !important; background: #8591a8 !important; }
+.success { color: var(--success-ink) !important; background: var(--success-bg) !important; border-color: #79b995 !important; }
+.error { color: var(--error-ink) !important; background: var(--error-bg) !important; border-color: #dfa0ae !important; }
+.timerbar { color: var(--ink) !important; background: var(--surface-deep) !important; border: 1px solid var(--border-ui) !important; }
+.timerbar .note { color: var(--ink) !important; }
+.timerbar strong { color: #fff !important; background: linear-gradient(100deg,var(--accent-ui),var(--accent-2)) !important; }
+.timerbar.warning { background: #ffe9ec !important; border-color: #e5a0ad !important; }
+.timerbar.warning .note { color: #81384a !important; }
+.timerbar.warning strong { color: #fff !important; background: #b32e4c !important; }
+.lang-btn { color: var(--ink) !important; background: var(--surface) !important; border-color: var(--border-ui) !important; }
+.lang-btn.active { color: var(--accent-ui) !important; background: var(--accent-soft) !important; border-color: var(--accent-ui) !important; }
+.urgency-field { color: var(--ink) !important; background: var(--surface-soft) !important; border: 1px solid var(--border-ui) !important; }
+.urgency-head label { color: var(--ink) !important; }
+.urgency-scale span { color: var(--ink) !important; background: var(--surface) !important; border: 1px solid var(--border-ui) !important; }
+.urgency-scale input:checked + span { color: var(--success-ink) !important; background: var(--success-bg) !important; border-color: #79b995 !important; }
+.urgency-ends { color: var(--muted-ui) !important; }
+.lang-btn.active { box-shadow: 0 0 0 2px color-mix(in srgb,var(--accent-ui) 15%,transparent) !important; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline-color: var(--accent-2) !important; }
+::selection { color: var(--ink); background: var(--accent-line); }
+@media (max-width: 720px) {
+  .top { align-items: flex-start; flex-wrap: wrap; }
+  .top-right { width: 100%; justify-content: space-between; gap: 8px; }
+  .theme-picker { padding: 4px 5px; }
+  .theme-btn { padding: 5px 6px; font-size: 8px; }
+  .tag { font-size: 9px; padding: 6px 8px; }
+}
+@media (max-width: 380px) {
+  .top-right { align-items: flex-start; flex-direction: column; }
+}
+
+
+/* ===== Published F64 winner board ===== */
+.winners-panel { text-align: left; }
+.winners-intro { text-align: center; padding: 8px 8px 18px; }
+.winner-trophy { font-size: 42px; line-height: 1.2; margin-bottom: 8px; }
+.winners-intro h2 { margin: 8px 0; font-size: clamp(25px,4vw,36px); }
+.winners-intro .sub { max-width: 690px; margin: 8px auto 14px; }
+.winner-total { display: inline-block; padding: 8px 13px; border-radius: 30px; background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--accent-ui); font-size: 11px; font-weight: 950; letter-spacing: 1px; }
+.winner-groups { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin-top: 12px; }
+.winner-group { min-width: 0; border: 1px solid var(--border-ui); border-radius: 17px; overflow: hidden; background: var(--surface); box-shadow: 0 7px 18px rgba(35,42,83,.06); }
+.winner-series { grid-column: 1 / -1; }
+.winner-group-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 7px; padding: 13px 15px; color: #fff; background: linear-gradient(105deg,var(--hero-a),var(--hero-b)); }
+.winner-group-head h3 { color: #fff; margin: 0; font-size: 14px; letter-spacing: .25px; }
+.winner-group-head span { flex: 0 0 auto; padding: 5px 9px; border-radius: 30px; color: #32220b; background: #ffe09a; font-size: 10px; font-weight: 950; }
+.winner-group-body { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; padding: 11px; }
+.winner-series .winner-group-body { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.winner-card { min-width: 0; display: flex; align-items: center; gap: 10px; padding: 11px; border: 1px solid var(--border-ui); border-radius: 13px; background: linear-gradient(145deg,var(--surface),var(--surface-soft)); }
+.winner-number { flex: 0 0 32px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: linear-gradient(135deg,var(--accent-ui),var(--accent-2)); font-size: 11px; font-weight: 950; }
+.winner-details { display: flex; flex-direction: column; min-width: 0; gap: 3px; }
+.winner-details strong { color: var(--ink); font-size: 13px; line-height: 1.25; overflow-wrap: anywhere; }
+.winner-username { color: var(--accent-2); font-size: 11px; font-weight: 850; overflow-wrap: anywhere; }
+.winner-entry-id { color: var(--muted-ui); font: 750 10px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap: anywhere; }
+.winner-footer { margin: 16px 4px 0; color: var(--muted-ui); text-align: center; font-size: 12px; line-height: 1.6; }
+@media (max-width: 720px) {
+  .winner-groups { grid-template-columns: 1fr; }
+  .winner-series { grid-column: auto; }
+  .winner-series .winner-group-body { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 430px) {
+  .winner-group-body, .winner-series .winner-group-body { grid-template-columns: 1fr; }
+  .winner-card { padding: 10px; }
+}
+
+
+/* Tablet product artwork: larger, cleaner, and blended like a cut-out on light themes. */
+.prize-item:has(.tablet-cover) { min-height: 246px; }
+.prize-art:has(.tablet-cover) { height: 184px; }
+.prize-art .tablet-cover {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  object-position: center;
+  mix-blend-mode: multiply;
+  transform: scale(1.02);
+  filter: contrast(1.08) saturate(1.06) drop-shadow(0 10px 10px rgba(20,30,50,.20));
+}
+.prize-item:hover .prize-art .tablet-cover { transform: translateY(-3px) scale(1.06); }
+body[data-theme="midnight"] .prize-art:has(.tablet-cover) {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+body[data-theme="midnight"] .prize-art .tablet-cover {
+  mix-blend-mode: normal;
+  filter: contrast(1.05) saturate(1.06) drop-shadow(0 7px 8px rgba(0,0,0,.24));
+}
+@media (max-width: 720px) {
+  .prize-item:has(.tablet-cover) { min-height: 226px; }
+  .prize-art:has(.tablet-cover) { height: 164px; }
+}
+
+
+/* Required camera permission gate for the timed quiz. */
+.camera-gate {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid var(--border-ui, #cbd2e9);
+  border-radius: 14px;
+  background: var(--surface-soft, #f5f7fb);
+}
+.camera-gate-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.camera-icon { font-size:22px; }
+.camera-gate-head strong { display:block; color:var(--ink, #202747); font-size:13px; }
+.camera-gate-head small { display:block; color:var(--muted-ui, #616b89); font-size:11px; margin-top:2px; }
+.camera-state {
+  margin-left:auto; padding:5px 8px; border-radius:20px; font-size:9px;
+  font-weight:900; letter-spacing:.6px; color:#8a5700; background:#fff1cf;
+  border:1px solid #e7ce91;
+}
+.camera-state.active { color:#17633f; background:#e5f6ec; border-color:#9acdad; }
+.camera-state.paused { color:#8d2d43; background:#fff0f2; border-color:#dfa0ae; }
+#cameraPreview {
+  display:none; width:min(100%, 250px); max-height:185px; object-fit:cover;
+  margin:12px auto 4px; border-radius:12px; background:#101629;
+  border:2px solid var(--accent-2, #347f91); transform:scaleX(-1);
+}
+#cameraPreview.visible { display:block; }
+.camera-disclosure { margin:9px 0 0; }
+.camera-gate .primary { margin-top:12px; }
+.camera-reconnect {
+  display:none; width:100%; margin-top:10px; padding:11px 14px;
+  border-radius:11px; border:1px solid #b33e59; background:#fff0f2;
+  color:#8d2d43; font-weight:850; cursor:pointer;
+}
+.camera-reconnect.visible { display:block; }
+@media (max-width:520px) {
+  .camera-gate { padding:12px; }
+  .camera-state { margin-left:0; }
+}
+
+</style>
+</head>
+<body data-theme="blossom">
+<main class="wrap">
+<header class="top"><div class="logo">F<span>64</span>
+</div>
+<div class="top-right">
+  <div class="theme-picker" role="group" aria-label="Choose website theme">
+    <span class="theme-label">THEME</span>
+    <div class="theme-options">
+      <button class="theme-btn" type="button" data-theme-choice="aurora" aria-pressed="false" title="Aurora theme"><i class="theme-dot dot-aurora"></i><span>AURA</span></button>
+      <button class="theme-btn active" type="button" data-theme-choice="blossom" aria-pressed="true" title="Blossom theme"><i class="theme-dot dot-blossom"></i><span>BLOOM</span></button>
+      <button class="theme-btn" type="button" data-theme-choice="midnight" aria-pressed="false" title="Midnight theme"><i class="theme-dot dot-midnight"></i><span>NOIR</span></button>
+    </div>
+  </div>
+  <div class="tag">OFFICIAL COMMUNITY GIVEAWAY</div>
+</div></header>
+<div class="hero">
+<section class="intro"><div class="eyebrow">F64 COMMUNITY PRESENTS</div>
+<h1>YOUR SSC PREP<br><span>GIVEAWAY.</span>
+</h1>
+<p>Take your SSC preparation forward! Win a OnePlus Pad Go 2 tablet, one of 3 FATMAN 2.0 books, one of 2 Black Books or one of 3 RBE SSC CGL Mains Test Series prizes in the F64 community giveaway.</p>
+<div class="chips">
+<b>📱 1 ONEPLUS PAD GO 2 WINNER</b><b>📚 3 FATMAN 2.0 WINNERS</b><b>📕 2 BLACK BOOK WINNERS</b><b>📝 3 RBE MAINS SERIES WINNERS</b><b>🔒 ONE ENTRY ONLY</b>
+</div>
+<div class="stats">
+<div class="stat">
+<strong>09</strong><small>Total winners</small>
+</div>
+<div class="stat">
+<strong>06</strong><small>Quiz questions</small>
+</div>
+<div class="stat">
+<strong>FREE</strong><small>Entry fee</small>
+</div>
+</div>
+<div class="note">No purchase required · One entry per Telegram username · Hosted by F64</div>
+<div class="note" style="margin-top:8px;color:var(--gold);font-weight:800">Entries close: 15 December 2026 · 9:00 PM IST<br>Winners announced · See the Winners tab below</div>
+<a class="channel-cta" href="https://t.me/F64STUDYSS" target="_blank" rel="noopener">📢 JOIN OFFICIAL F64 TELEGRAM CHANNEL</a><div class="countdown" id="countdown">
+<strong>⏳ ENTRIES CLOSE IN</strong><div class="clock">
+<div class="timebox">
+<b id="cdDays">--</b><small>DAYS</small>
+</div>
+<div class="timebox">
+<b id="cdHours">--</b><small>HRS</small>
+</div>
+<div class="timebox">
+<b id="cdMins">--</b><small>MIN</small>
+</div>
+<div class="timebox">
+<b id="cdSecs">--</b><small>SEC</small>
+</div>
+</div>
+<span class="note">15 DEC · 9:00 PM IST</span>
+</div></section>
+<aside class="prize" aria-label="Giveaway prizes">
+  <div class="eyebrow">9 WINNERS · 4 PRIZE OPTIONS</div>
+  <div class="prize-gallery">
+    <div class="prize-item">
+      <div class="prize-art">
+        <img class="tablet-cover" src="https://cdn.idealo.com/folder/Product/208952/8/208952803/s11_produktbild_max/oneplus-pad-go-2-128gb-wifi-shadow-black.jpg" alt="OnePlus Pad Go 2 Shadow Black tablet, front and rear product view" loading="eager" decoding="async" referrerpolicy="no-referrer">
+      </div>
+      <strong>ONEPLUS PAD GO 2</strong>
+      <span>1 tablet winner · 12.1-inch · 8GB RAM · 128GB · Shadow Black</span>
+    </div>
+    <div class="prize-item">
+      <div class="prize-art">
+        <img src="https://offer.parmarssc.in/assets/fatman-front.png" alt="Parmar SSC FATMAN 2.0 book cover" loading="eager" decoding="async">
+      </div>
+      <strong>FATMAN 2.0</strong>
+      <span>3 book winners</span>
+    </div>
+    <div class="prize-item">
+      <div class="prize-art">
+        <img class="blackbook-cover" src="https://www.ashirwadpublication.com/product_images/500x669nikhil-gupta-blackbook-of-english-vocabulary-march-2026-edition-english-medium-21000-words.webp" alt="Black Book of English Vocabulary cover" loading="lazy" decoding="async">
+      </div>
+      <strong>BLACK BOOK · ENGLISH VOCABULARY</strong>
+      <span>2 book winners</span>
+    </div>
+    <div class="prize-item">
+      <div class="prize-art">
+        <svg class="english-series-art rbe-series-art" viewBox="0 0 240 270" role="img" aria-labelledby="rbeSeriesTitle rbeSeriesDesc" xmlns="http://www.w3.org/2000/svg">
+          <title id="rbeSeriesTitle">RBE SSC CGL 2026 Tier-2 Mains Test Series</title>
+          <desc id="rbeSeriesDesc">A transparent-background illustration of an RBE Mains test-series booklet.</desc>
+          <defs>
+            <linearGradient id="rbeCover" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#173b72" />
+              <stop offset="1" stop-color="#07172f" />
+            </linearGradient>
+            <linearGradient id="rbeGold" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ffe88a" />
+              <stop offset="1" stop-color="#f4b84d" />
+            </linearGradient>
+          </defs>
+          <g class="cover-shadow" transform="translate(8 4) rotate(-3 112 130)">
+            <path d="M22 20 Q22 10 34 10 H207 Q222 10 222 25 V238 Q222 250 210 250 H36 Q22 250 22 236 Z" fill="#e7edf8" opacity=".55" transform="translate(9 8)" />
+            <path d="M14 14 Q14 4 27 4 H199 Q214 4 214 19 V232 Q214 245 201 245 H28 Q14 245 14 231 Z" fill="#f8faff" stroke="#c7d3e8" stroke-width="2" />
+            <path d="M14 19 Q14 4 29 4 H200 Q214 4 214 19 V91 H14 Z" fill="url(#rbeCover)" />
+            <rect x="14" y="90" width="200" height="6" fill="url(#rbeGold)" />
+            <circle cx="48" cy="48" r="27" fill="#fff" stroke="#d7353e" stroke-width="3" />
+            <path d="M48 29 L57 48 L48 65 L39 48 Z" fill="#183b72" />
+            <text x="48" y="54" text-anchor="middle" fill="#fff" font-size="8" font-weight="900">RBE</text>
+            <text x="142" y="40" text-anchor="middle" fill="#fff" font-size="10" font-weight="900" letter-spacing="1">RBE</text>
+            <text x="142" y="55" text-anchor="middle" fill="#dce8ff" font-size="7" font-weight="800" letter-spacing=".5">REVOLUTION BY EDUCATION</text>
+            <text x="114" y="126" text-anchor="middle" fill="#183b72" font-size="16" font-weight="1000">SSC CGL 2026</text>
+            <text x="114" y="153" text-anchor="middle" fill="#183b72" font-size="21" font-weight="1000">T-2 MAINS</text>
+            <text x="114" y="181" text-anchor="middle" fill="#183b72" font-size="20" font-weight="1000">TEST SERIES</text>
+            <path d="M40 193 H188" stroke="#e4b64e" stroke-width="3" stroke-linecap="round" />
+            <text x="114" y="211" text-anchor="middle" fill="#596a87" font-size="8" font-weight="900" letter-spacing=".5">50 MAINS MOCKS</text>
+            <text x="114" y="224" text-anchor="middle" fill="#596a87" font-size="8" font-weight="900" letter-spacing=".5">20 SECTIONAL TESTS</text>
+          </g>
+        </svg>
+      </div>
+      <strong>RBE SSC CGL MAINS TEST SERIES</strong>
+      <span>3 test-series winners</span>
+    </div>
+  </div>
+  <h2>🎁 9 PRIZES</h2>
+  <div class="prize-summary">
+    <div class="summary-line"><strong>OnePlus Pad Go 2 (Wi-Fi · 8GB + 128GB)</strong><span class="summary-count">× 1</span></div>
+    <div class="summary-line"><strong>FATMAN 2.0</strong><span class="summary-count">× 3</span></div>
+    <div class="summary-line"><strong>Black Book · English Vocabulary</strong><span class="summary-count">× 2</span></div>
+    <div class="summary-line"><strong>RBE SSC CGL Mains Test Series</strong><span class="summary-count">× 3</span></div>
+  </div>
+  <p class="note" style="margin-top:9px">Tablet details: 12.1-inch display · 8GB RAM · 128GB storage · Shadow Black.</p>
+</aside>
+</div>
+<nav class="tabs"><button class="tab active" data-tab="join">🚀 Enter giveaway</button><button class="tab" data-tab="rules">📜 Rules</button><button class="tab" data-tab="winners">🏆 Past winners</button></nav>
+<section class="closed" id="closed"><h2>TIME OVER! ⏰</h2>
+<p>F64 Giveaway entries are now closed.<br><strong>The 9 winners will be announced soon!</strong><br>Follow the official F64 Telegram channel for the announcement. The Winners tab contains results from the previous giveaway.</p>
+<a class="channel-cta" href="https://t.me/F64STUDYSS" target="_blank" rel="noopener">📢 JOIN F64 TELEGRAM CHANNEL</a></section><section class="section active" id="join"><div class="panel">
+<h2>01 / Your details</h2>
+<p class="sub">Use your real name and active Telegram username.</p>
+<div class="grid">
+<div class="field">
+<label>YOUR NAME</label><input id="name" maxlength="60" placeholder="Enter your name" autocomplete="name">
+</div>
+<div class="field">
+<label>TELEGRAM USERNAME</label><input id="telegram" maxlength="40" placeholder="@yourusername" autocomplete="off">
+</div>
+</div>
+<div class="field">
+<label>WHERE DID YOU FIND THIS GIVEAWAY?</label><select id="source" required><option value="" selected disabled>Select an option</option>
+<option value="F64 Telegram Channel">F64 Telegram Channel</option>
+<option value="Friend">Friend</option>
+<option value="Other">Other</option></select>
+</div>
+<div class="field">
+<label>WHICH PRIZE WOULD YOU PREFER?</label><select id="bookInterest" required><option value="" selected disabled>Select your preferred prize</option>
+<option value="OnePlus Pad Go 2">📱 OnePlus Pad Go 2 Tablet</option>
+<option value="FATMAN 2.0">📘 FATMAN 2.0</option>
+<option value="Black Book">📕 Black Book · English Vocabulary</option>
+<option value="RBE Mains Test Series">📝 RBE SSC CGL Mains Test Series</option>
+<option value="Any prize">🎁 Any prize — no preference</option>
+<option value="Quiz only">🎯 Just participating in the quiz</option></select><p class="note" style="margin:6px 2px 0">Your preference helps us understand what participants want. It does not guarantee the prize you receive.</p>
+</div>
+<div class="urgency-field" id="bookUrgencyField">
+<div class="urgency-head">
+<label>HOW INTERESTED ARE YOU IN THIS PRIZE?</label><span class="note">Select 1–5</span>
+</div>
+<div class="urgency-scale" role="radiogroup" aria-label="Prize interest rating">
+<label><input type="radio" name="bookUrgency" value="1"><span>1</span></label><label><input type="radio" name="bookUrgency" value="2"><span>2</span></label><label><input type="radio" name="bookUrgency" value="3"><span>3</span></label><label><input type="radio" name="bookUrgency" value="4"><span>4</span></label><label><input type="radio" name="bookUrgency" value="5"><span>5</span></label>
+</div>
+<div class="urgency-ends">
+<span>1 · Low interest</span><span>5 · Very interested</span>
+</div>
+</div>
+</div>
+<div class="panel">
+<div class="eyebrow">02 / YOUR GIVEAWAY ENTRY</div>
+<h2>Take your chance to win a OnePlus Pad Go 2 tablet, books or the RBE Mains Test Series</h2>
+<p class="sub">A quick challenge is waiting for you! Answer all six questions to complete your giveaway entry. Read carefully, keep an eye on the timer, and give it your best — Team F64!</p>
+<div class="note" style="margin-bottom:12px" >6 Questions <span aria-hidden="true">·</span> SSC CGL PYQs · Papers held 2021–2025 <span aria-hidden="true">·</span> Timed Round</div>
+<div class="note" style="margin:0 0 14px;padding:10px 12px;border:1px solid #ff759955;border-radius:12px;background:#ff75990d;color:#ffd2df">Please do not take or share screenshots, recordings, or quiz content during the attempt. Some activity signals may be logged for review. Entries may be disqualified if unfair activity is confirmed; browser signals alone are not proof.</div>
+<div class="progress"><div id="progress"></div></div>
+<div class="note" id="progressText">Ready when you are · 6 questions</div>
+<div id="quiz"><div class="q" id="quizStart">
+<h3>Ready for the F64 giveaway quiz?</h3>
+<p class="sub">Choose your quiz language. All six questions will appear in your selected language.</p>
+<div class="lang-choice">
+<button class="lang-btn" type="button" data-lang="hi">हिन्दी</button><button class="lang-btn" type="button" data-lang="en">English</button>
+</div>
+<p class="note" id="langHint">Select Hindi or English to continue.</p>
+</div></div>
+<div class="camera-gate" id="cameraGate">
+  <div class="camera-gate-head">
+    <span class="camera-icon" aria-hidden="true">📷</span>
+    <div><strong>Camera permission required</strong><small id="cameraStatus">Your camera must remain enabled throughout the quiz.</small></div>
+    <span class="camera-state" id="cameraState">NOT ENABLED</span>
+  </div>
+  <video id="cameraPreview" autoplay muted playsinline aria-label="Your live camera preview"></video>
+  <p class="note camera-disclosure">Your browser will ask for camera access when you start. The live preview stays on this page during the quiz. This page does not record or upload your camera video.</p>
+  <button class="camera-reconnect" id="cameraReconnect" type="button">RECONNECT CAMERA & RESUME QUIZ</button>
+  <button class="primary" id="startQuiz" type="button" disabled>ENABLE CAMERA & START QUIZ →</button>
+</div>
+<button class="primary" id="submit" style="display:none">SUBMIT MY ENTRY →</button><div class="success" id="success"></div>
+<div class="error" id="error"></div>
+<p class="note">By submitting, you agree that your name, Telegram username and quiz score may be used to manage this giveaway.</p>
+</div></section>
+<section class="section" id="rules"><div class="panel rules">
+<h2>Giveaway rules</h2>
+<ol>
+<li>Entry is completely free. No purchase or payment is needed.</li>
+<li>One entry per Telegram username. Duplicate entries are blocked by the server, not just by browser refresh.</li>
+<li>Use a valid Telegram username so the F64 team can contact the winner.</li>
+<li>One winner will receive one OnePlus Pad Go 2 tablet (12.1-inch, Wi-Fi, 8GB RAM + 128GB storage, Shadow Black). Each winner receives only one prize.</li>
+<li>There will be 9 winners in total: 3 winners will each receive one Parmar SSC FATMAN 2.0 book, 2 winners will each receive one Black Book, and 3 winners will each receive one RBE SSC CGL Mains Test Series prize.</li>
+<li>Quiz score is recorded. Winners are selected by a fair random draw among eligible entries; the quiz is an entry requirement, not a score-based ranking.</li>
+<li>Winner announcement and closing date will be posted on F64 Telegram channel.</li>
+<li>Never share OTPs, passwords or pay a fee to claim a prize.</li>
+</ol>
+<p class="note">Organizer: F64 · Prizes: 1 × OnePlus Pad Go 2 tablet + 3 × FATMAN 2.0 + 2 × Black Book + 3 × RBE SSC CGL Mains Test Series</p>
+</div></section>
+<section class="section" id="winners">
+  <div class="panel winners-panel">
+    <div class="winners-intro">
+      <div class="winner-trophy" aria-hidden="true">🏆</div>
+      <div class="eyebrow">F64 COMMUNITY · PREVIOUS GIVEAWAY RESULTS</div>
+      <h2>Previous Giveaway Winners</h2>
+      <p class="sub">These are the results from the previous F64 giveaway. The current giveaway has 9 prizes; its winners will be announced after entries close.</p>
+      <div class="winner-total">PREVIOUS GIVEAWAY · 10 WINNERS</div>
+    </div>
+    <div class="winner-groups"><section class="winner-group">
+  <header class="winner-group-head"><h3>FATMAN 2.0</h3><span>2 Winners</span></header>
+  <div class="winner-group-body"><article class="winner-card">
+  <span class="winner-number">01</span>
+  <div class="winner-details">
+    <strong>Akansha Saxena</strong>
+    <span class="winner-username">@akansha098</span>
+    <code class="winner-entry-id">F64-CC042608</code>
+  </div>
+</article><article class="winner-card">
+  <span class="winner-number">02</span>
+  <div class="winner-details">
+    <strong>Basant Kumar Verma</strong>
+    <span class="winner-username">@basant</span>
+    <code class="winner-entry-id">F64-56D09898</code>
+  </div>
+</article></div>
+</section><section class="winner-group">
+  <header class="winner-group-head"><h3>Black Book · English Vocabulary</h3><span>2 Winners</span></header>
+  <div class="winner-group-body"><article class="winner-card">
+  <span class="winner-number">03</span>
+  <div class="winner-details">
+    <strong>Charan</strong>
+    <span class="winner-username">@subhasri</span>
+    <code class="winner-entry-id">F64-A4AC4119</code>
+  </div>
+</article><article class="winner-card">
+  <span class="winner-number">04</span>
+  <div class="winner-details">
+    <strong>Rohit Sharma</strong>
+    <span class="winner-username">@rohiit178</span>
+    <code class="winner-entry-id">F64-AA856D8D</code>
+  </div>
+</article></div>
+</section><section class="winner-group">
+  <header class="winner-group-head"><h3>Pinnacle Maths</h3><span>1 Winner</span></header>
+  <div class="winner-group-body"><article class="winner-card">
+  <span class="winner-number">05</span>
+  <div class="winner-details">
+    <strong>Aditi Singh</strong>
+    <span class="winner-username">@sizux12</span>
+    <code class="winner-entry-id">F64-618BDB24</code>
+  </div>
+</article></div>
+</section><section class="winner-group winner-series">
+  <header class="winner-group-head"><h3>English Madhyam Test Series</h3><span>5 Winners</span></header>
+  <div class="winner-group-body"><article class="winner-card">
+  <span class="winner-number">06</span>
+  <div class="winner-details">
+    <strong>Tanu</strong>
+    <span class="winner-username">@saini3338</span>
+    <code class="winner-entry-id">F64-F6A2113F</code>
+  </div>
+</article><article class="winner-card">
+  <span class="winner-number">07</span>
+  <div class="winner-details">
+    <strong>Mr lova lova</strong>
+    <span class="winner-username">@username11052002</span>
+    <code class="winner-entry-id">F64-C3E14F8F</code>
+  </div>
+</article><article class="winner-card">
+  <span class="winner-number">08</span>
+  <div class="winner-details">
+    <strong>Aditya Singh Kush</strong>
+    <span class="winner-username">@adi_arsenic</span>
+    <code class="winner-entry-id">F64-D82B964B</code>
+  </div>
+</article><article class="winner-card">
+  <span class="winner-number">09</span>
+  <div class="winner-details">
+    <strong>Himanshu Tiwari</strong>
+    <span class="winner-username">@itzz_himansuu</span>
+    <code class="winner-entry-id">F64-F637DB39</code>
+  </div>
+</article><article class="winner-card">
+  <span class="winner-number">10</span>
+  <div class="winner-details">
+    <strong>bhawna</strong>
+    <span class="winner-username">@aspirantssc12</span>
+    <code class="winner-entry-id">F64-78F49742</code>
+  </div>
+</article></div>
+</section>
+    </div>
+    <p class="winner-footer">Please contact the F64 team through the official Telegram channel for prize coordination. Never share OTPs, passwords, or pay a fee to claim a prize.</p>
+    <div style="text-align:center;margin-top:18px"><a class="channel-cta" href="https://t.me/F64STUDYSS" target="_blank" rel="noopener">📢 CONTACT F64 TELEGRAM CHANNEL</a></div>
+  </div>
+</section>
+</main><script>
+// Three visual themes. The selected look is saved on this device only.
+(function () {
+  const allowed = ['aurora', 'blossom', 'midnight'];
+  const names = { aurora: '#e8ecf8', blossom: '#f4e9ed', midnight: '#101629' };
+  const buttons = Array.from(document.querySelectorAll('[data-theme-choice]'));
+  const meta = document.getElementById('browserThemeColor');
+  function applyTheme(theme, save) {
+    const selected = allowed.includes(theme) ? theme : 'blossom';
+    document.body.dataset.theme = selected;
+    buttons.forEach(button => {
+      const active = button.dataset.themeChoice === selected;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (meta) meta.setAttribute('content', names[selected]);
+    if (save) {
+      try { localStorage.setItem('f64-giveaway-theme-v2', selected); } catch (_) { /* Theme still works for this visit. */ }
+    }
+  }
+  let saved = 'blossom';
+  try { saved = localStorage.getItem('f64-giveaway-theme-v2') || 'blossom'; } catch (_) { /* Use the main theme. */ }
+  applyTheme(saved, false);
+  buttons.forEach(button => button.addEventListener('click', () => applyTheme(button.dataset.themeChoice, true)));
+})();
+
+const CONFIG = { BOOK_TITLE: "ONEPLUS PAD GO 2 / FATMAN 2.0 / BLACK BOOK / RBE MAINS TEST SERIES", TABLET_WINNERS: 1, FATMAN_WINNERS: 3, BLACK_BOOK_WINNERS: 2, BOOK_WINNERS: 5, TEST_SERIES_WINNERS: 3, WINNERS: 9, QUIZ_VERSION: "F64_CGL_2021_2025_V5", DEADLINE: "2026-12-15T21:00:00+05:30", API_URL: "https://script.google.com/macros/s/AKfycbyJ9k2VtIlkiMnp4m6TYvSChEi1mGyJfFZt4eqjiIljC_F4PAYduj_QOfjDWFUZjZR-/exec" };
+// SSC CGL Tier-I PYQ practice bank (exam cycles 2021–2025). Each attempt draws 2 GS, 2 Reasoning and 2 Maths questions; exactly four are hard.
+const questionBank = [
+  {
+    "id": "GK2101",
+    "year": 2021,
+    "paper": "21 Apr · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "GS · POLITY & LAW",
+    "topicHi": "GS · राजव्यवस्था एवं कानून",
+    "qEn": "Which law recognises the completion of Saptapadi as completing a Hindu marriage where that ceremony is customary?",
+    "qHi": "जहाँ सप्तपदी की रस्म प्रचलित हो, वहाँ इस रस्म के पूरा होने पर हिंदू विवाह को पूर्ण मानने वाला कानून कौन-सा है?",
+    "optsEn": [
+      "Indian Christian Marriage Act, 1862",
+      "Hindu Marriage Act, 1955",
+      "Parsi Marriage and Divorce Act, 1936",
+      "Muslim Personal Law (Shariat) Application Act, 1937"
+    ],
+    "optsHi": [
+      "भारतीय ईसाई विवाह अधिनियम, 1862",
+      "हिंदू विवाह अधिनियम, 1955",
+      "पारसी विवाह और तलाक अधिनियम, 1936",
+      "मुस्लिम पर्सनल लॉ (शरीयत) अधिनियम, 1937"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2021 Tier-I · 21 Apr 2022 · Shift 1"
+  },
+  {
+    "id": "GK2102",
+    "year": 2021,
+    "paper": "21 Apr · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "GS · ANCIENT HISTORY",
+    "topicHi": "GS · प्राचीन इतिहास",
+    "qEn": "Which one is NOT a site of Ashoka’s Minor Rock Edicts in Karnataka?",
+    "qHi": "निम्न में से कौन-सा कर्नाटक में अशोक के लघु शिलालेखों का स्थल नहीं है?",
+    "optsEn": [
+      "Maski",
+      "Gavimath",
+      "Brahmagiri",
+      "Rupnath"
+    ],
+    "optsHi": [
+      "मास्की",
+      "गविमठ",
+      "ब्रह्मगिरि",
+      "रूपनाथ"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2021 Tier-I · 21 Apr 2022 · Shift 1"
+  },
+  {
+    "id": "GK2201",
+    "year": 2022,
+    "paper": "1 Dec · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "GS · STATIC GK",
+    "topicHi": "GS · स्थिर सामान्य ज्ञान",
+    "qEn": "Which composer won the Grammy in 2015 for the album 'Winds of Samsara', a collaboration with South African flautist Wouter Kellerman?",
+    "qHi": "दक्षिण अफ्रीकी बाँसुरी वादक Wouter Kellerman के साथ 'Winds of Samsara' एल्बम के लिए 2015 में किस संगीतकार ने Grammy जीता?",
+    "optsEn": [
+      "Mano Murthy",
+      "Raghu Dixit",
+      "Ricky Kej",
+      "Subhashish Ghosh"
+    ],
+    "optsHi": [
+      "मनो मूर्ति",
+      "रघु दीक्षित",
+      "रिकी केज",
+      "सुभाषिश घोष"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2022 Tier-I · 1 Dec 2022 · Shift 1"
+  },
+  {
+    "id": "GK2202",
+    "year": 2022,
+    "paper": "1 Dec · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "GS · ECONOMIC AWARENESS",
+    "topicHi": "GS · आर्थिक जागरूकता",
+    "qEn": "When was the 'Vayudoot' airline set up in India?",
+    "qHi": "भारत में 'वायुदूत' एयरलाइन की स्थापना कब हुई थी?",
+    "optsEn": [
+      "1971",
+      "1969",
+      "1981",
+      "1991"
+    ],
+    "optsHi": [
+      "1971",
+      "1969",
+      "1981",
+      "1991"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2022 Tier-I · 1 Dec 2022 · Shift 1"
+  },
+  {
+    "id": "GK2301",
+    "year": 2023,
+    "paper": "14 Jul · Shift 1",
+    "difficulty": "EASY",
+    "time": 40,
+    "topic": "GS · SPORTS",
+    "topicHi": "GS · खेल",
+    "qEn": "What is the length of a badminton court for singles play?",
+    "qHi": "बैडमिंटन के एकल मुकाबले के कोर्ट की लंबाई कितनी होती है?",
+    "optsEn": [
+      "13.44 m",
+      "13.55 m",
+      "14.00 m",
+      "13.40 m"
+    ],
+    "optsHi": [
+      "13.44 मीटर",
+      "13.55 मीटर",
+      "14.00 मीटर",
+      "13.40 मीटर"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2023 · 14 Jul · Shift 1"
+  },
+  {
+    "id": "GK2302",
+    "year": 2023,
+    "paper": "14 Jul · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "GS · POLITY",
+    "topicHi": "GS · राजव्यवस्था",
+    "qEn": "Who heads the Indian Audit and Accounts Department?",
+    "qHi": "भारतीय लेखा परीक्षा और लेखा विभाग का प्रमुख कौन होता है?",
+    "optsEn": [
+      "Accountant General",
+      "Principal Accountant General",
+      "Director General",
+      "Comptroller and Auditor General of India"
+    ],
+    "optsHi": [
+      "महालेखाकार",
+      "प्रधान महालेखाकार",
+      "महानिदेशक",
+      "भारत के नियंत्रक एवं महालेखा परीक्षक"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2023 · 14 Jul · Shift 1"
+  },
+  {
+    "id": "GK2401",
+    "year": 2024,
+    "paper": "24 Sep · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "GS · AWARDS & CULTURE",
+    "topicHi": "GS · पुरस्कार एवं संस्कृति",
+    "qEn": "Which civilian award did sarod maestro Amjad Ali Khan receive from the Government of India in 2001?",
+    "qHi": "सरकार ने 2001 में सरोद वादक अमजद अली खान को कौन-सा नागरिक सम्मान दिया था?",
+    "optsEn": [
+      "Padma Vibhushan",
+      "Padma Shri",
+      "Bharat Ratna",
+      "Padma Bhushan"
+    ],
+    "optsHi": [
+      "पद्म विभूषण",
+      "पद्म श्री",
+      "भारत रत्न",
+      "पद्म भूषण"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2024 · 24 Sep · Shift 1"
+  },
+  {
+    "id": "GK2402",
+    "year": 2024,
+    "paper": "24 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "GS · FESTIVALS",
+    "topicHi": "GS · त्योहार",
+    "qEn": "By which name is Makar Sankranti commonly celebrated in Assam?",
+    "qHi": "असम में मकर संक्रांति को आमतौर पर किस नाम से मनाया जाता है?",
+    "optsEn": [
+      "Pongal",
+      "Thai Pongal",
+      "Magh Bihu",
+      "Pedda Panduga"
+    ],
+    "optsHi": [
+      "पोंगल",
+      "थाई पोंगल",
+      "माघ बिहू",
+      "पेद्दा पांडुगा"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2024 · 24 Sep · Shift 1"
+  },
+  {
+    "id": "GK2501",
+    "year": 2025,
+    "paper": "15 Sep · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "GS · SPACE & SCIENCE",
+    "topicHi": "GS · अंतरिक्ष एवं विज्ञान",
+    "qEn": "NISAR, the NASA–ISRO radar satellite, operates in which orbital regime?",
+    "qHi": "NASA–ISRO का रडार उपग्रह NISAR किस कक्षीय व्यवस्था में कार्य करता है?",
+    "optsEn": [
+      "Geostationary orbit (GEO)",
+      "Highly elliptical orbit (HEO)",
+      "Low Earth orbit (LEO)",
+      "Sun-synchronous orbit (SSO)"
+    ],
+    "optsHi": [
+      "भूस्थिर कक्षा (GEO)",
+      "अत्यधिक दीर्घवृत्ताकार कक्षा (HEO)",
+      "निम्न पृथ्वी कक्षा (LEO)",
+      "सूर्य-समकालिक कक्षा (SSO)"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2025 · 15 Sep · Shift 1"
+  },
+  {
+    "id": "GK2502",
+    "year": 2025,
+    "paper": "15 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "GS · PHYSICS",
+    "topicHi": "GS · भौतिक विज्ञान",
+    "qEn": "Why can steam at 100°C cause a more severe burn than water at 100°C?",
+    "qHi": "100°C की भाप, 100°C के पानी की तुलना में अधिक गंभीर जलन क्यों पैदा कर सकती है?",
+    "optsEn": [
+      "Steam is at a higher temperature",
+      "Steam releases latent heat of vaporisation on condensing",
+      "Steam has a higher specific heat capacity",
+      "Steam molecules have no intermolecular attraction"
+    ],
+    "optsHi": [
+      "भाप का तापमान अधिक होता है",
+      "संघनित होते समय भाप वाष्पीकरण की गुप्त ऊष्मा छोड़ती है",
+      "भाप की विशिष्ट ऊष्मा अधिक होती है",
+      "भाप के अणुओं में अंतराअणुक आकर्षण नहीं होता"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2025 · 15 Sep · Shift 1"
+  },
+  {
+    "id": "RE2101",
+    "year": 2021,
+    "paper": "21 Apr · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "REASONING · NUMBER SERIES",
+    "topicHi": "रीजनिंग · संख्या श्रृंखला",
+    "qEn": "Find the missing term: 1, 1, 2, 2, 6, 10, 42, ?, 1806.",
+    "qHi": "लुप्त पद ज्ञात कीजिए: 1, 1, 2, 2, 6, 10, 42, ?, 1806.",
+    "optsEn": [
+      "1389",
+      "1203",
+      "1302",
+      "1010"
+    ],
+    "optsHi": [
+      "1389",
+      "1203",
+      "1302",
+      "1010"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2021 Tier-I · 21 Apr 2022 · Shift 1"
+  },
+  {
+    "id": "RE2102",
+    "year": 2021,
+    "paper": "21 Apr · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "REASONING · LETTER SERIES",
+    "topicHi": "रीजनिंग · अक्षर श्रृंखला",
+    "qEn": "Choose the next letter: E, F, I, N, U, ?",
+    "qHi": "अगला अक्षर चुनिए: E, F, I, N, U, ?",
+    "optsEn": [
+      "N",
+      "Z",
+      "D",
+      "A"
+    ],
+    "optsHi": [
+      "N",
+      "Z",
+      "D",
+      "A"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2021 Tier-I · 21 Apr 2022 · Shift 1"
+  },
+  {
+    "id": "RE2201",
+    "year": 2022,
+    "paper": "1 Dec · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "REASONING · NUMBER SERIES",
+    "topicHi": "रीजनिंग · संख्या श्रृंखला",
+    "qEn": "Which number will replace the question mark in the series: 382, 322, 272, 232, 202, ?",
+    "qHi": "श्रृंखला में प्रश्नचिह्न के स्थान पर कौन-सी संख्या आएगी: 382, 322, 272, 232, 202, ?",
+    "optsEn": [
+      "182",
+      "150",
+      "168",
+      "132"
+    ],
+    "optsHi": [
+      "182",
+      "150",
+      "168",
+      "132"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2022 Tier-I · 1 Dec 2022 · Shift 1"
+  },
+  {
+    "id": "RE2202",
+    "year": 2022,
+    "paper": "1 Dec · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "REASONING · LETTER SERIES",
+    "topicHi": "रीजनिंग · अक्षर श्रृंखला",
+    "qEn": "Find the missing term: NMRQ, NDZG, NUHW, NLPM, ?",
+    "qHi": "लुप्त पद ज्ञात कीजिए: NMRQ, NDZG, NUHW, NLPM, ?",
+    "optsEn": [
+      "MQRQ",
+      "NCXC",
+      "NQRC",
+      "NHMH"
+    ],
+    "optsHi": [
+      "MQRQ",
+      "NCXC",
+      "NQRC",
+      "NHMH"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2022 Tier-I · 1 Dec 2022 · Shift 1"
+  },
+  {
+    "id": "RE2301",
+    "year": 2023,
+    "paper": "14 Jul · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "REASONING · SYLLOGISM",
+    "topicHi": "रीजनिंग · न्यायवाक्य",
+    "qEn": "Statements: Some desks are trays. Some trays are plates. Some plates are desks. Which conclusion follows? III. Some plates are trays.",
+    "qHi": "कथन: कुछ डेस्क ट्रे हैं। कुछ ट्रे प्लेट हैं। कुछ प्लेट डेस्क हैं। कौन-सा निष्कर्ष सही है? III. कुछ प्लेट, ट्रे हैं।",
+    "optsEn": [
+      "Only conclusion III follows",
+      "Only conclusion IV follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "optsHi": [
+      "केवल निष्कर्ष III सही है",
+      "केवल निष्कर्ष IV सही है",
+      "केवल निष्कर्ष II सही है",
+      "केवल निष्कर्ष I सही है"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2023 · 14 Jul · Shift 1"
+  },
+  {
+    "id": "RE2302",
+    "year": 2023,
+    "paper": "14 Jul · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "REASONING · DICTIONARY ORDER",
+    "topicHi": "रीजनिंग · शब्दकोश क्रम",
+    "qEn": "Arrange these words in dictionary order: 1 Warriors, 2 Warehouse, 3 Warcraft, 4 Warranty, 5 Wardrobe, 6 Wardenship.",
+    "qHi": "इन शब्दों को शब्दकोश क्रम में लगाइए: 1 Warriors, 2 Warehouse, 3 Warcraft, 4 Warranty, 5 Wardrobe, 6 Wardenship.",
+    "optsEn": [
+      "3, 6, 5, 2, 1, 4",
+      "3, 5, 6, 2, 1, 4",
+      "3, 5, 6, 2, 4, 1",
+      "3, 6, 5, 2, 4, 1"
+    ],
+    "optsHi": [
+      "3, 6, 5, 2, 1, 4",
+      "3, 5, 6, 2, 1, 4",
+      "3, 5, 6, 2, 4, 1",
+      "3, 6, 5, 2, 4, 1"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2023 · 14 Jul · Shift 1"
+  },
+  {
+    "id": "RE2401",
+    "year": 2024,
+    "paper": "24 Sep · Shift 1",
+    "difficulty": "EASY",
+    "time": 40,
+    "topic": "REASONING · NUMBER SERIES",
+    "topicHi": "रीजनिंग · संख्या श्रृंखला",
+    "qEn": "What number comes next: 32, 36, 44, 56, 72, ?",
+    "qHi": "अगली संख्या ज्ञात कीजिए: 32, 36, 44, 56, 72, ?",
+    "optsEn": [
+      "98",
+      "92",
+      "80",
+      "90"
+    ],
+    "optsHi": [
+      "98",
+      "92",
+      "80",
+      "90"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2024 · 24 Sep · Shift 1"
+  },
+  {
+    "id": "RE2402",
+    "year": 2024,
+    "paper": "24 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "REASONING · NUMBER ANALOGY",
+    "topicHi": "रीजनिंग · संख्या समानता",
+    "qEn": "Select the pair matching the pattern: 33 : 340 and 48 : 490. Which pair follows the same rule?",
+    "qHi": "33 : 340 और 48 : 490 के समान नियम वाला युग्म चुनिए।",
+    "optsEn": [
+      "27 : 270",
+      "31 : 279",
+      "44 : 460",
+      "63 : 640"
+    ],
+    "optsHi": [
+      "27 : 270",
+      "31 : 279",
+      "44 : 460",
+      "63 : 640"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2024 · 24 Sep · Shift 1"
+  },
+  {
+    "id": "RE2501",
+    "year": 2025,
+    "paper": "15 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "REASONING · STATEMENT & CONCLUSION",
+    "topicHi": "रीजनिंग · कथन एवं निष्कर्ष",
+    "qEn": "Statement: This year the economy grew by 8%, its highest rate in a decade. Conclusions: I. Economic reforms have succeeded. II. Growth in each previous year was below 8%. Which conclusion follows?",
+    "qHi": "कथन: इस वर्ष अर्थव्यवस्था 8% बढ़ी, जो एक दशक की सबसे ऊँची दर है। निष्कर्ष: I. आर्थिक सुधार सफल रहे। II. पिछले प्रत्येक वर्ष की वृद्धि 8% से कम थी। कौन-सा निष्कर्ष निकलता है?",
+    "optsEn": [
+      "Only conclusion I",
+      "Only conclusion II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "optsHi": [
+      "केवल निष्कर्ष I",
+      "केवल निष्कर्ष II",
+      "I और II दोनों",
+      "न तो I, न ही II"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2025 · 15 Sep · Shift 1"
+  },
+  {
+    "id": "RE2502",
+    "year": 2025,
+    "paper": "12 Sep · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "REASONING · LETTER CLUSTER",
+    "topicHi": "रीजनिंग · अक्षर समूह",
+    "qEn": "Find the missing cluster: MCFI, NEKP, OGPW, PIUD, ?",
+    "qHi": "लुप्त अक्षर समूह ज्ञात कीजिए: MCFI, NEKP, OGPW, PIUD, ?",
+    "optsEn": [
+      "N K Y D",
+      "Q L Y L",
+      "Q K Z K",
+      "Q K Z L"
+    ],
+    "optsHi": [
+      "N K Y D",
+      "Q L Y L",
+      "Q K Z K",
+      "Q K Z L"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2025 · 12 Sep · Shift 1"
+  },
+  {
+    "id": "MA2101",
+    "year": 2021,
+    "paper": "20 Apr · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "MATHS · COMPOUND INTEREST",
+    "topicHi": "गणित · चक्रवृद्धि ब्याज",
+    "qEn": "For 2 years, the difference between annual compound interest and simple interest at 15% p.a. is ₹1,944. Find the compound interest on the same principal for 2 years at 10% p.a.",
+    "qHi": "2 वर्षों के लिए 15% वार्षिक दर पर वार्षिक चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹1,944 है। उसी मूलधन पर 10% वार्षिक दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+    "optsEn": [
+      "₹20,500",
+      "₹27,216",
+      "₹18,060",
+      "₹18,144"
+    ],
+    "optsHi": [
+      "₹20,500",
+      "₹27,216",
+      "₹18,060",
+      "₹18,144"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2021 Tier-I · 20 Apr 2022 · Shift 1"
+  },
+  {
+    "id": "MA2102",
+    "year": 2021,
+    "paper": "20 Apr · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · TRIGONOMETRY",
+    "topicHi": "गणित · त्रिकोणमिति",
+    "qEn": "Two poles are 18 m and 30.5 m high. A wire joining their tops makes 30° with the horizontal. Find the wire length.",
+    "qHi": "दो खंभों की ऊँचाइयाँ 18 मीटर और 30.5 मीटर हैं। उनके शीर्षों को जोड़ने वाला तार क्षैतिज से 30° का कोण बनाता है। तार की लंबाई ज्ञात कीजिए।",
+    "optsEn": [
+      "28 m",
+      "36 m",
+      "20 m",
+      "25 m"
+    ],
+    "optsHi": [
+      "28 मीटर",
+      "36 मीटर",
+      "20 मीटर",
+      "25 मीटर"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2021 Tier-I · 20 Apr 2022 · Shift 1"
+  },
+  {
+    "id": "MA2201",
+    "year": 2022,
+    "paper": "1 Dec · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · TRIGONOMETRY",
+    "topicHi": "गणित · त्रिकोणमिति",
+    "qEn": "In triangle ABC, AB = 12 cm, AC = 10 cm and angle BAC = 60°. Find the length of BC.",
+    "qHi": "त्रिभुज ABC में AB = 12 सेमी, AC = 10 सेमी और ∠BAC = 60° है। BC की लंबाई ज्ञात कीजिए।",
+    "optsEn": [
+      "10 cm",
+      "13.20 cm",
+      "7.13 cm",
+      "11.13 cm"
+    ],
+    "optsHi": [
+      "10 सेमी",
+      "13.20 सेमी",
+      "7.13 सेमी",
+      "11.13 सेमी"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2022 Tier-I · 1 Dec 2022 · Shift 1"
+  },
+  {
+    "id": "MA2202",
+    "year": 2022,
+    "paper": "1 Dec · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "MATHS · ALGEBRA",
+    "topicHi": "गणित · बीजगणित",
+    "qEn": "If [(17)³ + (7)³] / (17² + 7² − k) = 24, find the value of k.",
+    "qHi": "यदि [(17)³ + (7)³] / (17² + 7² − k) = 24 है, तो k का मान ज्ञात कीजिए।",
+    "optsEn": [
+      "24",
+      "119",
+      "109",
+      "128"
+    ],
+    "optsHi": [
+      "24",
+      "119",
+      "109",
+      "128"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2022 Tier-I · 1 Dec 2022 · Shift 1"
+  },
+  {
+    "id": "MA2301",
+    "year": 2023,
+    "paper": "14 Jul · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · AVERAGE SPEED",
+    "topicHi": "गणित · औसत चाल",
+    "qEn": "A traveller covers 120 km at 80 km/h, then 100 km at 40 km/h, and returns to the starting point at 75 km/h. What is the approximate average speed for the whole trip?",
+    "qHi": "एक यात्री 120 किमी की दूरी 80 किमी/घंटा से, अगली 100 किमी 40 किमी/घंटा से तय करता है और फिर 75 किमी/घंटा से शुरुआती स्थान पर लौटता है। पूरी यात्रा की लगभग औसत चाल क्या है?",
+    "optsEn": [
+      "63.46 km/h",
+      "58.74 km/h",
+      "68.15 km/h",
+      "49.58 km/h"
+    ],
+    "optsHi": [
+      "63.46 किमी/घंटा",
+      "58.74 किमी/घंटा",
+      "68.15 किमी/घंटा",
+      "49.58 किमी/घंटा"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2023 · 14 Jul · Shift 1"
+  },
+  {
+    "id": "MA2302",
+    "year": 2023,
+    "paper": "14 Jul · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · TIME & WORK",
+    "topicHi": "गणित · समय एवं कार्य",
+    "qEn": "Eight men can finish a job in 45 days, while eight women can finish the same job in 18 days. How long will five men and eight women take working together?",
+    "qHi": "8 पुरुष किसी काम को 45 दिनों में और 8 महिलाएँ उसी काम को 18 दिनों में पूरा करती हैं। 5 पुरुष और 8 महिलाएँ मिलकर काम कितने दिनों में पूरा करेंगी?",
+    "optsEn": [
+      "12 days",
+      "13.2 days",
+      "14.4 days",
+      "15.6 days"
+    ],
+    "optsHi": [
+      "12 दिन",
+      "13.2 दिन",
+      "14.4 दिन",
+      "15.6 दिन"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2023 · 14 Jul · Shift 1"
+  },
+  {
+    "id": "MA2401",
+    "year": 2024,
+    "paper": "24 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · PIPES & CISTERNS",
+    "topicHi": "गणित · नल एवं टंकी",
+    "qEn": "One pipe works six times as fast as another. Together they fill a tank in 40 minutes. How long would the slower pipe alone take?",
+    "qHi": "एक पाइप दूसरे पाइप से 6 गुना तेज़ है। दोनों मिलकर टंकी को 40 मिनट में भरते हैं। धीमा पाइप अकेले टंकी कितने मिनट में भरेगा?",
+    "optsEn": [
+      "290 min",
+      "275 min",
+      "285 min",
+      "280 min"
+    ],
+    "optsHi": [
+      "290 मिनट",
+      "275 मिनट",
+      "285 मिनट",
+      "280 मिनट"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2024 · 24 Sep · Shift 1"
+  },
+  {
+    "id": "MA2402",
+    "year": 2024,
+    "paper": "24 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · SIMPLE INTEREST",
+    "topicHi": "गणित · साधारण ब्याज",
+    "qEn": "In how many years will ₹10,800 become ₹24,800 at 15.5% simple interest per annum? Round to two decimal places.",
+    "qHi": "15.5% वार्षिक साधारण ब्याज की दर से ₹10,800 की राशि ₹24,800 कितने वर्षों में होगी? उत्तर दो दशमलव स्थान तक दीजिए।",
+    "optsEn": [
+      "7.72 years",
+      "9.54 years",
+      "6.89 years",
+      "8.36 years"
+    ],
+    "optsHi": [
+      "7.72 वर्ष",
+      "9.54 वर्ष",
+      "6.89 वर्ष",
+      "8.36 वर्ष"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2024 · 24 Sep · Shift 1"
+  },
+  {
+    "id": "MA2501",
+    "year": 2025,
+    "paper": "15 Sep · Shift 1",
+    "difficulty": "MEDIUM",
+    "time": 40,
+    "topic": "MATHS · MENSURATION",
+    "topicHi": "गणित · क्षेत्रमिति",
+    "qEn": "A hemisphere of radius 12 cm is melted and recast into smaller hemispheres of radius 3 cm. How many smaller hemispheres are obtained?",
+    "qHi": "12 सेमी त्रिज्या वाले एक अर्धगोले को पिघलाकर 3 सेमी त्रिज्या के छोटे अर्धगोले बनाए जाते हैं। कितने छोटे अर्धगोले बनेंगे?",
+    "optsEn": [
+      "32",
+      "64",
+      "12",
+      "54"
+    ],
+    "optsHi": [
+      "32",
+      "64",
+      "12",
+      "54"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2025 · 15 Sep · Shift 1"
+  },
+  {
+    "id": "MA2502",
+    "year": 2025,
+    "paper": "15 Sep · Shift 1",
+    "difficulty": "HARD",
+    "time": 40,
+    "topic": "MATHS · DISCOUNT & PROFIT",
+    "topicHi": "गणित · छूट एवं लाभ",
+    "qEn": "A publisher gives a bookstore 30% off a novel’s cover price, then adds shipping equal to 5% of the discounted price. The store resells it for ₹1,620 more than its cost, making 40% profit. Find the original cover price.",
+    "qHi": "प्रकाशक किसी उपन्यास के कवर मूल्य पर 30% छूट देता है और छूट के बाद के मूल्य पर 5% शिपिंग जोड़ता है। दुकानदार इसे अपनी लागत से ₹1,620 अधिक में बेचकर 40% लाभ कमाता है। मूल कवर मूल्य ज्ञात कीजिए।",
+    "optsEn": [
+      "₹5,510.20",
+      "₹19,254.62",
+      "₹18,181.82",
+      "₹20,654.67"
+    ],
+    "optsHi": [
+      "₹5,510.20",
+      "₹19,254.62",
+      "₹18,181.82",
+      "₹20,654.67"
+    ],
+    "type": "mcq",
+    "sourceLabel": "SSC CGL 2025 · 15 Sep · Shift 1"
+  }
+];
+function secureRandomIndex(max) {
+  if (window.crypto && window.crypto.getRandomValues) {
+    const buf = new Uint32Array(1);
+    const limit = Math.floor(0x100000000 / max) * max;
+    let value;
+    do { window.crypto.getRandomValues(buf); value = buf[0]; } while (value >= limit);
+    return value % max;
+  }
+  return Math.floor(Math.random() * max);
+}
+function shuffleArray(a) {
+  const out = a.slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = secureRandomIndex(i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+function chooseQuizQuestions(prizePreference) {
+  const groups = [
+    { key: 'GK', items: questionBank.filter(q => q.id.startsWith('GK')) },
+    { key: 'RE', items: questionBank.filter(q => q.id.startsWith('RE')) },
+    { key: 'MA', items: questionBank.filter(q => q.id.startsWith('MA')) }
+  ];
+  // Tablet preference gets 4 HARD questions; every other preference keeps the earlier 2-HARD format.
+  // In both modes, the subject mix stays exactly 2 GS + 2 Reasoning + 2 Maths.
+  const hardTarget = prizePreference === 'OnePlus Pad Go 2' ? 4 : 2;
+  const hardSections = new Set(shuffleArray(groups.map(g => g.key)).slice(0, 2));
+  const selected = [];
+  groups.forEach(group => {
+    const hard = shuffleArray(group.items.filter(q => q.difficulty === 'HARD'));
+    const regular = shuffleArray(group.items.filter(q => q.difficulty !== 'HARD'));
+    if (hardSections.has(group.key)) {
+      if (hard.length < (hardTarget === 4 ? 2 : 1)) throw new Error('Question bank does not have enough HARD questions in ' + group.key);
+      if (regular.length < (hardTarget === 4 ? 0 : 1)) throw new Error('Question bank does not have enough regular questions in ' + group.key);
+      if (hardTarget === 4) selected.push(hard[0], hard[1]);
+      else selected.push(hard[0], regular[0]);
+    } else {
+      if (regular.length < 2) throw new Error('Question bank needs at least two non-HARD questions in ' + group.key);
+      selected.push(regular[0], regular[1]);
+    }
+  });
+  const actualHard = selected.filter(q => q.difficulty === 'HARD').length;
+  if (actualHard !== hardTarget) throw new Error('Quiz difficulty selection mismatch. Expected ' + hardTarget + ' HARD questions.');
+  // Shuffle both question order and the answer-option order for every attempt.
+  return shuffleArray(selected.map(q => ({ ...q, time: 40, displayOrder: shuffleArray([0, 1, 2, 3]) })));
+}
+let questions = [];
+
+const deadline = new Date(CONFIG.DEADLINE).getTime();
+function updateCountdown() { const left = deadline - Date.now(); if (left <= 0) { document.getElementById('countdown').style.display = 'none'; document.getElementById('join').style.display = 'none'; document.getElementById('rules').style.display = 'none'; document.getElementById('closed').style.display = 'block'; document.querySelectorAll('.tabs .tab[data-tab="join"],.tabs .tab[data-tab="rules"]').forEach(x => x.style.display = 'none'); const winnersTab = document.querySelector('.tabs .tab[data-tab="winners"]'); if (winnersTab) winnersTab.style.display = 'inline-block'; document.querySelectorAll('#join input,#join select,#join button').forEach(x => x.disabled = true); return false; } const d = Math.floor(left / 86400000), h = Math.floor(left % 86400000 / 3600000), m = Math.floor(left % 3600000 / 60000), s = Math.floor(left % 60000 / 1000);[['cdDays', d], ['cdHours', h], ['cdMins', m], ['cdSecs', s]].forEach(([id, v]) => document.getElementById(id).textContent = String(v).padStart(2, '0')); return true; }
+updateCountdown(); setInterval(updateCountdown, 1000);
+const quiz = document.getElementById('quiz'), submitBtn = document.getElementById('submit');
+let current = 0, timer = null, secondsLeft = 0, started = false, answers = Array(6).fill(null), elapsed = Array(6).fill(0), questionStartedAt = 0, finished = false, selectedLanguage = null, cameraStream = null, cameraPaused = false, cameraPausedAt = 0, sessionId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : ("f64-" + Date.now() + "-" + Math.random().toString(36).slice(2, 10));
+const L = { en: { start: 'START QUIZ →', question: 'QUESTION', mcq: 'MULTIPLE CHOICE', type: 'MULTIPLE CHOICE', limit: 'SECOND LIMIT', left: 'TIME LEFT', instruction: 'Answer before the timer ends. When time is up, the quiz automatically moves to the next question.', next: 'LOCK ANSWER & NEXT →', finish: 'LOCK ANSWER & FINISH', complete: 'All 6 questions completed! 🎯', ready: 'Your answers are ready. Submit your entry below to save your score.', progress: n => `${n} of 6 answered`, error: 'Before starting, enter your name and a valid Telegram username.', submit: 'VERIFYING & SUBMITTING…', submitted: 'ENTRY SUBMITTED ✓', retry: 'TRY AGAIN →' }, hi: { start: 'क्विज़ शुरू करें →', question: 'प्रश्न', mcq: 'बहुविकल्पीय प्रश्न', type: 'बहुविकल्पीय प्रश्न', limit: 'सेकंड की समय-सीमा', left: 'बचा हुआ समय', instruction: 'समय समाप्त होने से पहले उत्तर दें। समय पूरा होते ही अगला प्रश्न अपने आप खुल जाएगा।', next: 'उत्तर लॉक करें और आगे बढ़ें →', finish: 'उत्तर लॉक करें और समाप्त करें', complete: 'आपके सभी 6 प्रश्न पूरे हो गए! 🎯', ready: 'आपके उत्तर तैयार हैं। अपनी एंट्री दर्ज करने के लिए नीचे सबमिट करें।', progress: n => `${n} में से 6 प्रश्नों के उत्तर दिए`, error: 'शुरू करने से पहले अपना नाम और सही Telegram username भरें।', submit: 'जमा किया जा रहा है…', submitted: 'एंट्री जमा हो गई ✓', retry: 'दोबारा प्रयास करें →' } };
+function tr(k, ...a) { const v = L[selectedLanguage || 'en'][k]; return typeof v === 'function' ? v(...a) : v; }
+function norm(s) { return String(s || "").normalize('NFKC').trim().toLowerCase().replace(/[\s\-_.’']/g, ""); }
+function typoDistance(a, b) {
+  const x = Array.from(a), y = Array.from(b), m = x.length, n = y.length;
+  if (Math.abs(m - n) > 2) return 99;
+  const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(99));
+  for (let i = 0; i <= m; i++)dp[i][0] = i;
+  for (let j = 0; j <= n; j++)dp[0][j] = j;
+  for (let i = 1; i <= m; i++)for (let j = 1; j <= n; j++) {
+    // Insertions/deletions and adjacent transpositions are common typing slips.
+    dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + (x[i - 1] === y[j - 1] ? 0 : 2));
+    if (i > 1 && j > 1 && x[i - 1] === y[j - 2] && x[i - 2] === y[j - 1]) dp[i][j] = Math.min(dp[i][j], dp[i - 2][j - 2] + 1);
+  }
+  return dp[m][n];
+}
+function typedAnswerMatches(answer, accepted) {
+  const candidate = norm(answer);
+  if (!candidate) return false;
+  return accepted.some(alias => {
+    const target = norm(alias);
+    if (candidate === target) return true;
+    const limit = 1;
+    return Math.abs(Array.from(candidate).length - Array.from(target).length) <= limit && typoDistance(candidate, target) <= limit;
+  });
+}
+function updateProgress() { const n = answers.filter(v => v !== null && v !== "").length; document.getElementById('progress').style.width = (n / 6 * 100) + '%'; document.getElementById('progressText').textContent = tr('progress', n); }
+function renderQuestion() {
+  if (current >= questions.length) { finishQuiz(); return; }
+  const q = questions[current]; secondsLeft = q.time; questionStartedAt = Date.now();
+  quiz.innerHTML = '';
+  const d = document.createElement('div'); d.className = 'q';
+  const wm = document.createElement('div'); wm.className = 'quiz-watermark'; wm.setAttribute('aria-hidden', 'true'); wm.textContent = 'F64 • ' + (document.getElementById('name').value.trim().slice(0, 24) || 'GIVEAWAY ENTRY') + ' • DO NOT SHARE'; d.append(wm);
+  const top = document.createElement('div'); top.className = 'qtop';
+  top.innerHTML = `<span>${tr('question')} 0${current + 1} / 06</span><span>${selectedLanguage === 'hi' ? q.topicHi : q.topic}</span>`;
+  const meta = document.createElement('div'); meta.className = 'qmeta';
+  const type = document.createElement('span'); type.className = 'pill'; type.textContent = q.type === 'mcq' ? tr('mcq') : tr('type');
+  const duration = document.createElement('span'); duration.className = 'pill'; duration.textContent = q.time + ' ' + tr('limit');
+  const pyq = document.createElement('span'); pyq.className = 'pill'; pyq.textContent = q.sourceLabel;
+  meta.append(type, duration, pyq);
+  const h = document.createElement('h3'); h.textContent = selectedLanguage === 'hi' ? q.qHi : q.qEn;
+  const timerbar = document.createElement('div'); timerbar.className = 'timerbar'; timerbar.id = 'timerbar';
+  timerbar.innerHTML = `<span class="note">${tr('left')}</span><strong id="timerText">${secondsLeft}s</strong>`;
+  d.append(top, meta, h, timerbar);
+  if (q.type === 'mcq') {
+    (q.displayOrder || [0,1,2,3]).forEach(originalIndex => { const a = (selectedLanguage === 'hi' ? q.optsHi : q.optsEn)[originalIndex]; const l = document.createElement('label'); l.className = 'opt'; const inp = document.createElement('input'); inp.type = 'radio'; inp.name = 'currentAnswer'; inp.value = originalIndex; const span = document.createElement('span'); span.textContent = a; l.append(inp, span); d.append(l); inp.addEventListener('change', () => { nextBtn.textContent = current === questions.length - 1 ? tr('finish') : tr('next'); }); });
+  } else {
+    const wrap = document.createElement('div'); wrap.className = 'answerbox'; const inp = document.createElement('input'); inp.id = 'typedAnswer'; inp.type = 'text'; inp.maxLength = 40; inp.autocomplete = 'off'; inp.placeholder = selectedLanguage === 'hi' ? q.placeholderHi : q.placeholderEn; inp.setAttribute('aria-label', selectedLanguage === 'hi' ? 'एक शब्द में उत्तर' : 'Your one-word answer'); inp.addEventListener('input', () => { nextBtn.textContent = inp.value.trim() ? (current === questions.length - 1 ? tr('finish') : tr('next')) : (current === questions.length - 1 ? 'FINISH / SKIP →' : 'SKIP QUESTION →'); }); wrap.append(inp); d.append(wrap);
+  }
+  const feedback = document.createElement('div'); feedback.className = 'qfeedback'; feedback.textContent = tr('instruction');
+  d.append(feedback);
+  const nav = document.createElement('div'); nav.className = 'quiznav';
+  const nextBtn = document.createElement('button'); nextBtn.className = 'primary'; nextBtn.type = 'button'; nextBtn.textContent = current === questions.length - 1 ? (selectedLanguage === 'hi' ? 'उत्तर लॉक करें और समाप्त करें' : 'LOCK ANSWER & FINISH') : (selectedLanguage === 'hi' ? 'SKIP / आगे बढ़ें →' : 'SKIP QUESTION →'); nextBtn.disabled = false;
+  nextBtn.onclick = () => { captureAnswer(); advanceQuestion(); };
+  nav.append(nextBtn); d.append(nav); quiz.append(d);
+  startTimer();
+}
+function captureAnswer() {
+  const q = questions[current]; let val = null;
+  if (q.type === 'mcq') { const v = document.querySelector('input[name="currentAnswer"]:checked'); val = v ? Number(v.value) : null; }
+  else { const v = document.getElementById('typedAnswer'); val = v ? norm(v.value) : ""; }
+  answers[current] = val;
+  elapsed[current] = Math.min(q.time, Math.max(0, Math.floor((Date.now() - questionStartedAt) / 1000)));
+  updateProgress();
+}
+function startTimer() {
+  clearInterval(timer);
+  if (cameraPaused || !cameraStream || !cameraStream.getVideoTracks().some(track => track.readyState === 'live')) return;
+  timer = setInterval(() => {
+    secondsLeft--;
+    const t = document.getElementById('timerText'), bar = document.getElementById('timerbar');
+    if (t) t.textContent = secondsLeft + 's';
+    if (bar && secondsLeft <= 10) bar.classList.add('warning');
+    if (secondsLeft <= 0) { clearInterval(timer); captureAnswer(); advanceQuestion(true); }
+  }, 1000);
+}
+function advanceQuestion(timedOut = false) {
+  clearInterval(timer);
+  if (answers[current] === null) answers[current] = questions[current].type === 'mcq' ? null : "";
+  current++;
+  if (current >= questions.length) { finishQuiz(); return; }
+  renderQuestion();
+}
+function stopQuizCamera(finalStatus = 'Camera stopped — quiz completed.') {
+  if (cameraStream) {
+    cameraStream.getTracks().forEach(track => { try { track.stop(); } catch (_) {} });
+    cameraStream = null;
+  }
+  cameraPaused = false;
+  const video = document.getElementById('cameraPreview');
+  if (video) { video.srcObject = null; video.classList.remove('visible'); }
+  const state = document.getElementById('cameraState');
+  const status = document.getElementById('cameraStatus');
+  if (state) { state.textContent = 'STOPPED'; state.className = 'camera-state'; }
+  if (status) status.textContent = finalStatus;
+  const reconnect = document.getElementById('cameraReconnect');
+  if (reconnect) reconnect.classList.remove('visible');
+}
+function pauseQuizForCamera() {
+  if (!started || finished || cameraPaused) return;
+  clearInterval(timer);
+  cameraPaused = true;
+  cameraPausedAt = Date.now();
+  const state = document.getElementById('cameraState');
+  const status = document.getElementById('cameraStatus');
+  const reconnect = document.getElementById('cameraReconnect');
+  if (state) { state.textContent = 'PAUSED'; state.className = 'camera-state paused'; }
+  if (status) status.textContent = 'Camera connection was interrupted. The quiz timer is paused.';
+  if (reconnect) reconnect.classList.add('visible');
+  const err = document.getElementById('error');
+  if (err) { err.textContent = 'Camera disconnected. Re-enable camera access to continue your quiz.'; err.style.display = 'block'; }
+}
+async function requestQuizCamera() {
+  const err = document.getElementById('error');
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    if (err) { err.textContent = 'Camera access is not supported here. Open this giveaway over HTTPS in an updated browser and try again.'; err.style.display = 'block'; }
+    return false;
+  }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' }, audio: false });
+    const track = stream.getVideoTracks()[0];
+    if (!track || track.readyState !== 'live') {
+      stream.getTracks().forEach(t => t.stop());
+      throw new Error('No active camera track was provided by the browser.');
+    }
+    if (cameraStream) cameraStream.getTracks().forEach(t => { try { t.stop(); } catch (_) {} });
+    cameraStream = stream;
+    const video = document.getElementById('cameraPreview');
+    video.srcObject = stream;
+    video.classList.add('visible');
+    try { await video.play(); } catch (_) {}
+    const state = document.getElementById('cameraState');
+    const status = document.getElementById('cameraStatus');
+    if (state) { state.textContent = 'CAMERA ON'; state.className = 'camera-state active'; }
+    if (status) status.textContent = 'Camera is active and must stay connected while the quiz runs.';
+    track.addEventListener('ended', pauseQuizForCamera, { once: true });
+    const reconnect = document.getElementById('cameraReconnect');
+    if (reconnect) reconnect.classList.remove('visible');
+    if (err) err.style.display = 'none';
+    return true;
+  } catch (e) {
+    const message = e && e.name === 'NotAllowedError'
+      ? 'Camera permission was denied. Allow camera access in your browser and try again. The quiz cannot start without it.'
+      : e && e.name === 'NotFoundError'
+        ? 'No camera was found on this device. Connect or enable a camera to start the quiz.'
+        : 'Camera could not be started. Check browser permissions and make sure the site is opened over HTTPS, then try again.';
+    if (err) { err.textContent = message; err.style.display = 'block'; }
+    const state = document.getElementById('cameraState');
+    const status = document.getElementById('cameraStatus');
+    if (state) { state.textContent = 'NOT ENABLED'; state.className = 'camera-state'; }
+    if (status) status.textContent = 'Camera permission is required before the quiz can begin.';
+    return false;
+  }
+}
+async function reconnectQuizCamera() {
+  const ok = await requestQuizCamera();
+  if (!ok) return;
+  if (cameraPaused && started && !finished) {
+    questionStartedAt += Date.now() - cameraPausedAt;
+    cameraPaused = false;
+    const state = document.getElementById('cameraState');
+    const status = document.getElementById('cameraStatus');
+    if (state) { state.textContent = 'CAMERA ON'; state.className = 'camera-state active'; }
+    if (status) status.textContent = 'Camera reconnected. Your quiz has resumed.';
+    startTimer();
+  }
+}
+function finishQuiz() {
+  clearInterval(timer); finished = true;
+  stopQuizCamera();
+  quiz.innerHTML = `<div class="q"><h3>${tr('complete')}</h3><p class="sub">${tr('ready')}</p></div>`;
+  submitBtn.style.display = 'block'; submitBtn.disabled = false; submitBtn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+document.querySelectorAll('.lang-btn').forEach(b => b.onclick = () => { if (started) return; selectedLanguage = b.dataset.lang; document.querySelectorAll('.lang-btn').forEach(x => x.classList.toggle('active', x === b)); document.getElementById('startQuiz').disabled = false; document.getElementById('startQuiz').textContent = selectedLanguage === 'hi' ? 'कैमरा अनुमति दें और क्विज़ शुरू करें →' : 'ENABLE CAMERA & START QUIZ →'; document.getElementById('langHint').textContent = selectedLanguage === 'hi' ? 'आपने हिन्दी चुनी है। सभी प्रश्न हिन्दी में होंगे।' : 'English selected. All questions will appear in English.'; });
+document.getElementById('startQuiz').onclick = async () => {
+  const startButton = document.getElementById('startQuiz');
+  if (startButton.disabled || started) return;
+  if (!updateCountdown()) return;
+  const name = document.getElementById('name').value.trim(), tg = document.getElementById('telegram').value.trim().replace(/^@/, '').toLowerCase();
+  if (!selectedLanguage) { const err = document.getElementById('error'); err.textContent = 'Please select Hindi or English first.'; err.style.display = 'block'; return; }
+  if (name.length < 2 || !/^[a-z0-9_]{5,32}$/i.test(tg)) { const err = document.getElementById('error'); err.textContent = tr('error'); err.style.display = 'block'; return; }
+  const source = document.getElementById('source').value;
+  const prizePreference = document.getElementById('bookInterest').value;
+  const bookInterest = prizePreference === 'Quiz only' ? 'No' : 'Yes';
+  const bookUrgency = document.querySelector('input[name="bookUrgency"]:checked')?.value || '';
+  if (!source || !prizePreference || (bookInterest === 'Yes' && !bookUrgency)) { const err = document.getElementById('error'); err.textContent = 'Please complete all required details before starting the quiz.'; err.style.display = 'block'; return; }
+  document.getElementById('error').style.display = 'none';
+  startButton.disabled = true;
+  startButton.textContent = 'REQUESTING CAMERA PERMISSION…';
+  const cameraReady = await requestQuizCamera();
+  if (!cameraReady) {
+    startButton.disabled = false;
+    startButton.textContent = 'RETRY CAMERA & START QUIZ →';
+    return;
+  }
+  if (!updateCountdown()) { stopQuizCamera('Camera stopped because the giveaway has closed.'); return; }
+  started = true; questions = chooseQuizQuestions(prizePreference); answers = Array(6).fill(null); elapsed = Array(6).fill(0); document.getElementById('name').disabled = true; document.getElementById('telegram').disabled = true; document.getElementById('source').disabled = true; document.getElementById('bookInterest').disabled = true; document.querySelectorAll('input[name="bookUrgency"]').forEach(x => x.disabled = true);
+  startButton.style.display = 'none';
+  const reconnectButton = document.getElementById('cameraReconnect');
+  if (reconnectButton) reconnectButton.classList.remove('visible');
+  renderQuestion();
+};
+document.getElementById('cameraReconnect').onclick = reconnectQuizCamera;
+document.getElementById('bookInterest').addEventListener('change', function() {
+  const field = document.getElementById('bookUrgencyField');
+  const show = this.value !== '' && this.value !== 'Quiz only';
+  field.style.display = show ? 'block' : 'none';
+  if (!show) document.querySelectorAll('input[name="bookUrgency"]').forEach(x => x.checked = false);
+});
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => { document.querySelectorAll('.tab,.section').forEach(x => x.classList.remove('active')); b.classList.add('active'); document.getElementById(b.dataset.tab).classList.add('active') ;});
+const ready = () => CONFIG.API_URL.startsWith('https://script.google.com/macros/s/') && CONFIG.API_URL.endsWith('/exec');
+submitBtn.onclick = async () => {
+  if (Date.now() >= deadline) { updateCountdown(); return; }
+  const err = document.getElementById('error'), ok = document.getElementById('success'); err.style.display = 'none'; ok.style.display = 'none';
+  const name = document.getElementById('name').value.trim(), tg = document.getElementById('telegram').value.trim().replace(/^@/, '').toLowerCase();
+  if (!started || !finished) { err.textContent = 'Please complete all 6 timed questions first.'; err.style.display = 'block'; return; }
+  if (!ready()) { err.textContent = 'Admin setup pending: the Apps Script /exec URL is not configured in this file.'; err.style.display = 'block'; return; }
+  const answerText = questions.map((q, i) => {
+    const a = answers[i];
+    return q.type === 'mcq' ? (q.id + ':' + (a === null ? '-1' : String(a))) : (q.id + ':' + (a || ''));
+  });
+  const btn = submitBtn; btn.disabled = true; btn.textContent = tr('submit');
+  try {
+    const res = await fetch(CONFIG.API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ name, telegram: '@' + tg, source: document.getElementById('source').value, bookInterest: document.getElementById('bookInterest').value === 'Quiz only' ? 'No' : 'Yes', prizePreference: document.getElementById('bookInterest').value, bookUrgency: document.getElementById('bookInterest').value !== 'Quiz only' ? (document.querySelector('input[name="bookUrgency"]:checked')?.value || '') : '', answers: answerText.join('|'), timings: elapsed.join(','), language: selectedLanguage, sessionId, quizVersion: CONFIG.QUIZ_VERSION, questionCount: questions.length }) });
+    const out = await res.json(); if (!out.ok) throw new Error(out.error || 'Entry could not be saved');
+    if (out.verified !== true || !Number.isInteger(Number(out.score)) || Number(out.score) < 0 || Number(out.score) > 6) throw new Error('Backend verification response is incomplete. Please ask the admin to redeploy the latest Code.gs version.');
+    ok.innerHTML = `<b>🎉 ENTRY CONFIRMED!</b><br>Your Entry ID: <b>${out.entryId}</b><br><span class="note">Your timed quiz entry has been recorded and your answers were checked by the server. Take a screenshot of this confirmation.</span>`;
+    ok.style.display = 'block'; btn.textContent = tr('submitted'); stopQuizCamera('Camera stopped — entry submitted.'); document.querySelectorAll('input,select').forEach(x => x.disabled = true); window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+  } catch (e) { const msg = String(e && e.message || ''); err.textContent = msg.toLowerCase().includes('entries are closed') ? 'The live giveaway server is still using an old deadline. Admin: update the existing Apps Script deployment to the latest Code.gs version, then try again.' : (msg.includes('already') ? 'This Telegram username has already entered. Only one entry is allowed.' : msg); err.style.display = 'block'; btn.disabled = false; btn.textContent = tr('retry'); }
+};
+window.addEventListener('beforeunload', e => { if (cameraStream) cameraStream.getTracks().forEach(track => { try { track.stop(); } catch (_) {} }); if (started && !finished) { e.preventDefault(); e.returnValue = 'Quiz is in progress. Leaving may reset your timed attempt.'; } });
+
+// F64 quiz monitoring: best-effort browser signals only (not proof of a captured image).
+(function() {
+  const isLive = () => started && !finished;
+  // sessionId is generated once and also included with the final entry.
+  const lastAlertAt = {};
+  function logQuizAlert(eventType) {
+    if (!isLive()) return;
+    const now = Date.now();
+    if (lastAlertAt[eventType] && now - lastAlertAt[eventType] < 4000) return;
+    lastAlertAt[eventType] = now;
+    const payload = {
+      action: 'quiz_event',
+      eventType,
+      name: document.getElementById('name').value.trim(),
+      telegram: document.getElementById('telegram').value.trim().replace(/^@/, '').toLowerCase(),
+      questionNumber: Math.min(6, current + 1),
+      questionId: questions[current] ? questions[current].id : '',
+      sessionId,
+      userAgent: navigator.userAgent || '',
+      eventTime: new Date().toISOString()
+    };
+    const body = JSON.stringify(payload);
+    // Use the same CORS text/plain POST pattern as final entry submission.
+    // keepalive lets the request continue while a tab is being hidden or closed.
+    try {
+      fetch(CONFIG.API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body,
+        keepalive: true,
+        cache: 'no-store'
+      }).then(async response => {
+        const result = await response.json().catch(() => null);
+        if (!response.ok || !result || result.ok !== true) {
+          console.warn('F64 monitoring event was not confirmed by the server.', result && result.error ? result.error : response.status);
+        }
+      }).catch(error => {
+        // Backup transport for browsers that abort fetch during page dismissal.
+        try {
+          if (navigator.sendBeacon) {
+            const beaconBody = new Blob([body], { type: 'text/plain;charset=UTF-8' });
+            navigator.sendBeacon(CONFIG.API_URL, beaconBody);
+          }
+        } catch (_) { }
+        console.warn('F64 monitoring event transport failed.', error);
+      });
+    } catch (error) {
+      try {
+        if (navigator.sendBeacon) {
+          const beaconBody = new Blob([body], { type: 'text/plain;charset=UTF-8' });
+          navigator.sendBeacon(CONFIG.API_URL, beaconBody);
+        }
+      } catch (_) { }
+    }
+  }
+  // Mobile browsers do not expose a direct screenshot event. As a best-effort
+  // heuristic, flag mobile app/window interruptions (which can coincide with capture
+  // UI) while the quiz is live. This may also flag app switching or notifications.
+  const isMobileCaptureContext = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') {
+      logQuizAlert('TAB_HIDDEN');
+      if (isMobileCaptureContext) logQuizAlert('MOBILE_CAPTURE_SUSPECT');
+    }
+  });
+  window.addEventListener('blur', () => {
+    logQuizAlert('WINDOW_BLUR');
+    if (isMobileCaptureContext) logQuizAlert('MOBILE_CAPTURE_SUSPECT');
+  });
+  // Windows/macOS screenshot keys are not consistently exposed to web pages.
+  function inspectKey(e) {
+    if (!isLive()) return;
+    const k = String(e.key || '').toLowerCase();
+    const code = String(e.code || '').toLowerCase();
+    const printScreen = k === 'printscreen' || code === 'printscreen';
+    const screenshotShortcut = e.shiftKey && (['s', '3', '4', '5'].includes(k)) && (e.metaKey || e.ctrlKey || e.getModifierState?.('Meta'));
+    if (printScreen) logQuizAlert('PRINT_SCREEN_KEY');
+    else if (screenshotShortcut) logQuizAlert('SCREENSHOT_SHORTCUT');
+  }
+  document.addEventListener('keydown', inspectKey, true);
+  document.addEventListener('keyup', inspectKey, true);
+  // If a screenshot image is copied and pasted into the quiz, log that signal too.
+  document.addEventListener('paste', e => {
+    if (!isLive()) return;
+    const items = Array.from(e.clipboardData?.items || []);
+    if (items.some(item => item.type && item.type.startsWith('image/'))) logQuizAlert('IMAGE_PASTED');
+    const root = document.getElementById('quiz');
+    if (root && e.target && root.contains(e.target)) e.preventDefault();
+  }, true);
+  const inQuiz = e => { const root = document.getElementById('quiz'); return !!(root && e.target && root.contains(e.target)); };
+  ['contextmenu', 'copy', 'cut', 'dragstart'].forEach(evt => {
+    document.addEventListener(evt, e => { if (isLive() && inQuiz(e)) { e.preventDefault(); e.stopPropagation(); } }, true);
+  });
+})();
+
+</script>
+</body>
+</html>
